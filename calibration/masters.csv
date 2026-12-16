@@ -1,0 +1,15 @@
+file,kind,exposure_s,gain,filter,date,use,note
+/Users/jiamuh/python/astrophotography/calibration/masterflat_rgb_dec12_26.fits,flat,,100,rgb,2026-12-13,yes,"gain not recorded, assumed 100"
+/Users/jiamuh/python/astrophotography/calibration/masterflat_rgb_dec12_26_test.fits,flat,,100,rgb,2026-12-13,no,"gain not recorded, assumed 100; variant or test file"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Bias/Masterbias_gain100.xisf,bias,0,100,,2024-08-24,yes,
+/Volumes/Jiamu12/asiair_data/Calibration_data/Dark/masterdark_120s_nov28_25.xisf,dark,120,100,,2025-10-20,yes,"gain not recorded, assumed 100"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Dark/masterdark_300s_dec10_24.xisf,dark,300,100,,2024-08-24,yes,"exposure from file name; gain not recorded, assumed 100"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Dark/masterdark_300s_oct30_24.xisf,dark,300,100,,2024-08-24,yes,"exposure from file name; gain not recorded, assumed 100"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Dark/masterdark_600s.xisf,dark,600,100,,2024-08-25,yes,"exposure from file name; gain not recorded, assumed 100"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Dark/masterdark_60s.xisf,dark,60,100,,2024-08-17,yes,"exposure from file name; gain not recorded, assumed 100"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Flat/cloudbased_masterflat.xisf,flat,300,100,rgb,2025-07-21,no,"gain not recorded, assumed 100; variant or test file; raw level, bias subtracted when loaded"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Flat/masterflat_nb.xisf,flat,,100,nb,2025-02-24,yes,"gain not recorded, assumed 100; raw level, bias subtracted when loaded"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Flat/masterflat_rgb.xisf,flat,,100,rgb,2025-02-26,yes,"gain not recorded, assumed 100; raw level, bias subtracted when loaded"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Flat/masterflat_rgb_clonestamp.xisf,flat,,100,rgb,2025-02-26,no,"gain not recorded, assumed 100; variant or test file; raw level, bias subtracted when loaded"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Flat/masterflat_rgb_dec17_25.xisf,flat,,100,rgb,2025-12-18,yes,"gain not recorded, assumed 100; raw level, bias subtracted when loaded"
+/Volumes/Jiamu12/asiair_data/Calibration_data/Flat/masterflat_rgb_nov28.xisf,flat,,100,rgb,2025-10-18,yes,"gain not recorded, assumed 100; raw level, bias subtracted when loaded"

@@ -1,0 +1,18 @@
+# Code only: ignore everything, then allow scripts and small text tables.
+*
+!*/
+!.gitignore
+!*.py
+!*.csv
+!*.tsv
+!*.txt
+!*.json
+!*.xml
+!*.md
+
+# Observing site (private); pipeline/site_example.py is the template
+pipeline/site.py
+
+# Not part of the repository
+asiair_backup/
+__pycache__/

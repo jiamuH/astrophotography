@@ -1,0 +1,1921 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T23:15:22 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T23:15:22	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=&-c=83.44113-7.50804&-c.rs=4&-out.max=3&-out.meta=h	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=158	
+#  158 catalogues with potential matches were examined.
+#
+#INFO	-c=083.441130-07.508040,rs=4.	
+#Constraint -out.meta=h
+
+#RESOURCE=yCat_1119
+#Name: I/119
+#Title: Southern Durchmusterung (Schoenfeld+ 1886)
+#INFO	ivoid=ivo://cds.vizier/i/119	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/119	    IVOID of underlying data collection
+#INFO	creator=Schoenfeld E.	    First author or institution
+#INFO	cites=1886BD....C......0S	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/119	    Dataset landing page
+#INFO	publication_date=2012-11-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1855:	eq_FK4 B1855
+#Table	I_119_sd:
+#Name: I/119/sd
+#Title: The SD catalog
+#Column	zone	(I3)		[ucd=meta.id.part;meta.main]
+#Column	num	(I5)		[ucd=meta.id.part;meta.main]
+#Column	n_num	(A1)		[ucd=meta.note]
+#Column	mag	(F4.1)		[ucd=phot.mag;em.opt.V]
+#Column	RA1855	(A10)		[ucd=pos.eq.ra;meta.main]
+#Column	DE1855	(A8)		[ucd=pos.eq.dec;meta.main]
+#Column	_RA.icrs	(A10)		[ucd=pos.eq.ra]
+#Column	_DE.icrs	(A9)		[ucd=pos.eq.dec]
+
+#RESOURCE=yCat_1197
+#Name: I/197A
+#Title: Tycho Input Catalogue, Revised version (Egret+ 1992)
+#INFO	ivoid=ivo://cds.vizier/i/197a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/197a	    IVOID of underlying data collection
+#INFO	creator=Egret D.	    First author or institution
+#INFO	cites=bibcode:1992A&A...258..217E	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=1992	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/197A	    Dataset landing page
+#INFO	publication_date=2004-06-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_1990.000:	eq_FK5 J2000
+#Table	I_197A_tic:
+#Name: I/197A/tic
+#Title: The catalogue, zones 0/37.5deg
+#Column	TICID1	(I4)		[ucd=obs.field]
+#Column	TICID2	(I5)		[ucd=meta.id.part;meta.main]
+#Column	RAJ2000	(A12)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A12)		[ucd=pos.eq.dec;meta.main]
+#Column	ePos	(I4)		[ucd=stat.error]
+#Column	e_Bmag	(F5.2)		[ucd=stat.error]
+#Column	Bmag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	e_Vmag	(F5.2)		[ucd=stat.error]
+#Column	Vmag	(F5.2)		[ucd=phot.mag;em.opt.V]
+#Column	Flag1	(I1)		[ucd=meta.code]
+TICID1	TICID2	RAJ2000	DEJ2000	ePos	e_Bmag	Bmag	e_Vmag	Vmag	Flag1
+----	-----	------------	------------	----	-----	-----	-----	-----	-
+5333	   24	05 33 45.809	-07 30 28.55	  76	 0.40	11.95	     	 0.00	0
+
+
+#RESOURCE=yCat_1239
+#Name: I/239
+#Title: The Hipparcos and Tycho Catalogues (ESA 1997)
+#INFO	ivoid=ivo://cds.vizier/i/239	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/239	    IVOID of underlying data collection
+#INFO	creator=ESA 1997	    First author or institution
+#INFO	cites=1997HIP...C......0E	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/239	    Dataset landing page
+#INFO	publication_date=2021-11-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_1991.250:	ICRS
+#Coosys	H:	ICRS
+#Table	I_239_hip_main:
+#Name: I/239/hip_main
+#Title: The Hipparcos Main Catalogue
+#Column	HIP	(I6)		[ucd=meta.id;meta.main]
+#Column	RAhms	(A11)		[ucd=pos.eq.ra]
+#Column	DEdms	(A11)		[ucd=pos.eq.dec]
+#Column	Vmag	(F5.2)		[ucd=phot.mag;em.opt.V]
+#Column	RAICRS	(F12.8)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F12.8)		[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F7.2)		[ucd=pos.parallax.trig]
+#Column	pmRA	(F8.2)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F8.2)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_Plx	(F6.2)		[ucd=stat.error;pos.parallax]
+#Column	B-V	(F6.3)		[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	Notes	(A1)		[ucd=meta.note]
+#Column	_RA.icrs	(F12.8)		[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F12.8)		[ucd=pos.eq.dec]
+#Table	I_239_h_dm_com:
+#Name: I/239/h_dm_com
+#Title: Double and Multiples: Component solutions -COMP
+#Column	CCDM	(A10)		[ucd=meta.id.cross]
+#Column	Qual	(A1)		[ucd=meta.code.qual;stat.fit]
+#Column	comp_id	(A1)		[ucd=meta.id.part]
+#Column	HIP	(I6)		[ucd=meta.id]
+#Column	Hp	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	RAICRS	(F12.8)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F12.8)		[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F7.2)		[ucd=pos.parallax.trig]
+#Column	theta	(F7.3)		[ucd=pos.posAng]
+#Column	rho	(F8.3)		[ucd=pos.angDistance]
+#Column	_RA.icrs	(F12.8)		[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F12.8)		[ucd=pos.eq.dec]
+#Table	I_239_solar_ha:
+#Name: I/239/solar_ha
+#Title: Solar System Annex: Astrometric catalogue
+#Column	ID	(I3)		[ucd=meta.id;meta.main]
+#Column	RAICRS	(F11.7)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F11.7)		[ucd=pos.eq.dec;meta.main]
+#Column	Ep-2440000	(F13.7)		[ucd=time.epoch]
+#Column	delay	(F5.2)		[ucd=time.epoch;arith.diff]
+#Column	theta	(F7.3)		[ucd=pos.posAng]
+#Column	e_lambda	(F6.2)		[ucd=stat.error]
+#Column	flag	(I1)		[ucd=meta.code.error]
+#Table	I_239_solar_t:
+#Name: I/239/solar_t
+#Title: Solar System Annex: Tycho astrometry/photometry
+#Column	ID	(I3)		[ucd=meta.id;meta.main]
+#Column	Ep-2440000	(F13.7)		[ucd=time.epoch]
+#Column	RAICRS	(F11.7)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F11.7)		[ucd=pos.eq.dec;meta.main]
+#Column	BTmag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	VTmag	(F5.2)		[ucd=phot.mag;em.opt.V]
+#Column	Flag	(I1)		[ucd=meta.code.error]
+#Column	e_RAICRS	(F5.1)		[ucd=stat.error;pos.eq.ra]
+#Column	e_DEICRS	(F5.1)		[ucd=stat.error;pos.eq.dec]
+#Column	DE/RA	(F5.2)		[ucd=stat.correlation]
+#Column	theta	(F6.2)		[ucd=pos.posAng]
+#Column	sign_z	(I2)		[ucd=meta.code.error;instr.setup]
+#Column	e_incl	(F5.1)		[ucd=stat.error]
+#Column	e_vert	(F5.1)		[ucd=stat.error]
+#Table	I_239_tyc_main:
+#Name: I/239/tyc_main
+#Title: The main part of Tycho Catalogue
+#Column	TYC	(A12)		[ucd=meta.id;meta.main]
+#Column	RAhms	(A11)		[ucd=pos.eq.ra]
+#Column	DEdms	(A11)		[ucd=pos.eq.dec]
+#Column	Vmag	(F5.2)		[ucd=phot.mag;em.opt.V]
+#Column	RAICRS	(F12.8)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F12.8)		[ucd=pos.eq.dec;meta.main]
+#Column	BTmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	VTmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	B-V	(F6.3)		[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	_RA.icrs	(F12.8)		[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F12.8)		[ucd=pos.eq.dec]
+
+#RESOURCE=yCat_1243
+#Name: I/243
+#Title: The PMM USNO-A1.0 Catalogue (Monet 1997)
+#INFO	ivoid=ivo://cds.vizier/i/243	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/243	    IVOID of underlying data collection
+#INFO	creator=Monet D.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/243	    Dataset landing page
+#INFO	publication_date=2024-08-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_243_out:
+#Name: I/243/out
+#Title: * output (out of 526,280,881 stars)
+#Column	USNO-A1.0	(a13)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	GSCflag	(A1)		[ucd=meta.code]
+#Column	Mflag	(A1)		[ucd=meta.code]
+#Column	Bmag	(F4.1)		[ucd=phot.mag;em.opt.B]
+#Column	Rmag	(F4.1)		[ucd=phot.mag;em.opt.R]
+#Column	Epoch	(F8.3)		[ucd=time.epoch]
+USNO-A1.0	RA_ICRS	DE_ICRS	GSCflag	Mflag	Bmag	Rmag	Epoch
+-------------	----------	----------	-	-	----	----	--------
+0750-01454500	083.440842	-07.508003	G	 	12.0	11.4	1955.878
+
+
+#RESOURCE=yCat_1246
+#Name: I/246
+#Title: The ACT Reference Catalog (Urban+ 1997)
+#INFO	ivoid=ivo://cds.vizier/i/246	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/246	    IVOID of underlying data collection
+#INFO	creator=Urban S.E.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/246	    Dataset landing page
+#INFO	publication_date=1998-06-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	I_246_act:
+#Name: I/246/act
+#Title:     Full ACT catalog, originally split into 48 files, each 30min wide
+#Column	RA(ICRS)	(A13)		[ucd=pos.eq.ra;meta.main]
+#Column	DE(ICRS)	(A13)		[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F8.5)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.4)		[ucd=pos.pm;pos.eq.dec]
+#Column	BTmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	VTmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	TYC	(a12)		[ucd=meta.id;meta.main]
+#Column	HIP	(I6)		[ucd=meta.id]
+
+#RESOURCE=yCat_1250
+#Name: I/250
+#Title: The Tycho Reference Catalogue (Hog+ 1998)
+#INFO	ivoid=ivo://cds.vizier/i/250	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/250	    IVOID of underlying data collection
+#INFO	creator=Hog E.	    First author or institution
+#INFO	cites=1998A&A.(in press)	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/250	    Dataset landing page
+#INFO	publication_date=1998-06-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_250_catalog:
+#Name: I/250/catalog
+#Title: The TRC catalogue
+#Column	TYCID1	(I4)		[ucd=meta.id;meta.main]
+#Column	TYCID2	(I5)		[ucd=meta.id]
+#Column	TYCID3	(I1)		[ucd=meta.id]
+#Column	RA(ICRS)	(F12.8)		[ucd=pos.eq.ra;meta.main]
+#Column	DE(ICRS)	(F12.8)		[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F6.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F6.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	BT	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	VT	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	ACTflg	(A1)		[ucd=meta.note]
+
+#RESOURCE=yCat_1252
+#Name: I/252
+#Title: The USNO-A2.0 Catalogue (Monet+ 1998)
+#INFO	ivoid=ivo://cds.vizier/i/252	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/252	    IVOID of underlying data collection
+#INFO	creator=Monet D. Bird A.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/252	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_252_out:
+#Name: I/252/out
+#Title: * output (out of 526,280,881 stars)
+#Column	USNO-A2.0	(a13)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	ACTflag	(A1)		[ucd=meta.code]
+#Column	Mflag	(A1)		[ucd=meta.code]
+#Column	Bmag	(F4.1)		[ucd=phot.mag;em.opt.B]
+#Column	Rmag	(F4.1)		[ucd=phot.mag;em.opt.R]
+#Column	Epoch	(F8.3)		[ucd=time.epoch]
+USNO-A2.0	RAJ2000	DEJ2000	ACTflag	Mflag	Bmag	Rmag	Epoch
+-------------	----------	----------	-	-	----	----	--------
+0750-01448459	083.441145	-07.508020	 	 	12.0	11.5	1955.878
+
+
+#RESOURCE=yCat_1254
+#Name: I/254
+#Title: The HST Guide Star Catalog, Version 1.2 (Lasker+ 1996)
+#INFO	ivoid=ivo://cds.vizier/i/254	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/254	    IVOID of underlying data collection
+#INFO	creator=Morrison J.E.	    First author or institution
+#INFO	cites=bibcode:2001AJ....121.1752M	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2001	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/254	    Dataset landing page
+#INFO	publication_date=2025-10-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_254_out:
+#Name: I/254/out
+#Title: output (out of 25,258,765 positions)
+#Column	GSC	(A10)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)		[ucd=pos.eq.dec;meta.main]
+#Column	PosErr	(F4.1)		[ucd=stat.error]
+#Column	Pmag	(F5.2)		[ucd=phot.mag;em.opt]
+#Column	e_Pmag	(F5.2)		[ucd=stat.error;phot.mag]
+#Column	n_Pmag	(I2)		[ucd=meta.note]
+#Column	Class	(I1)		[ucd=src.class]
+#Column	Plate	(A4)		[ucd=obs.field]
+#Column	Epoch	(F8.3)		[ucd=time.epoch]
+GSC	RAJ2000	DEJ2000	PosErr	Pmag	e_Pmag	n_Pmag	Class	Plate	Epoch
+----------	---------	---------	----	-----	-----	--	-	----	--------
+0533300024	083.44121	-07.50807	 0.6	11.84	 0.40	 0	0	02NS	1984.895
+0533300024	083.44110	-07.50806	 0.4	11.92	 0.42	 0	0	02NB	1984.007
+0533300024	083.44113	-07.50804	 0.4	11.75	 0.40	 0	0	00DX	1982.797
+
+
+#RESOURCE=yCat_1255
+#Name: I/255
+#Title: The HST Guide Star Catalog, Version GSC-ACT (Lasker+ 1996-99)
+#INFO	ivoid=ivo://cds.vizier/i/255	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/255	    IVOID of underlying data collection
+#INFO	creator=Lasker B.M.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/255	    Dataset landing page
+#INFO	publication_date=2026-04-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_255_out:
+#Name: I/255/out
+#Title: output (out of 25,258,765 positions)
+#Column	GSC	(A10)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)		[ucd=pos.eq.dec;meta.main]
+#Column	PosErr	(F4.1)		[ucd=stat.error]
+#Column	Pmag	(F5.2)		[ucd=phot.mag;em.opt]
+#Column	e_Pmag	(F5.2)		[ucd=stat.error;phot.mag]
+#Column	n_Pmag	(I2)		[ucd=meta.note]
+#Column	Class	(I1)		[ucd=src.class]
+#Column	Epoch	(F8.3)		[ucd=time.epoch]
+GSC	RAJ2000	DEJ2000	PosErr	Pmag	e_Pmag	n_Pmag	Class	Epoch
+----------	---------	---------	----	-----	-----	--	-	--------
+0533300024	083.44117	-07.50805	 0.4	11.78	 0.40	 0	0	1982.797
+0533300024	083.44111	-07.50802	 0.6	11.85	 0.41	 0	0	1984.895
+0533300024	083.44116	-07.50801	 0.4	11.92	 0.46	 0	0	1984.007
+
+
+#RESOURCE=yCat_1259
+#Name: I/259
+#Title: The Tycho-2 Catalogue (Hog+ 2000)
+#INFO	ivoid=ivo://cds.vizier/i/259	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/259	    IVOID of underlying data collection
+#INFO	creator=Hog E.	    First author or institution
+#INFO	cites=bibcode:2000A&A...355L..27H	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2000	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/259	    Dataset landing page
+#INFO	publication_date=2000-02-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_1991.250:	eq_FK5 J2000
+#Table	I_259_tyc2:
+#Name: I/259/tyc2
+#Title: *The Tycho-2 main catalogue
+#Column	TYC1	(I4)		[ucd=meta.id.part;meta.main]
+#Column	TYC2	(I5)		[ucd=meta.id.part;meta.main]
+#Column	TYC3	(I1)		[ucd=meta.id.part;meta.main]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	BTmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	VTmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	HIP	(I6)		[ucd=meta.id]
+#Column	RA(ICRS)	(F12.8)		[ucd=pos.eq.ra;meta.main]
+#Column	DE(ICRS)	(F12.8)		[ucd=pos.eq.dec;meta.main]
+TYC1	TYC2	TYC3	pmRA	pmDE	BTmag	VTmag	HIP	RA(ICRS)	DE(ICRS)
+----	-----	-	-------	-------	------	------	------	------------	------------
+5333	   24	1	   -0.3	    0.2	12.259	11.365	      	 83.44113528	 -7.50804389
+
+#Table	I_259_suppl_1:
+#Name: I/259/suppl_1
+#Title: The Tycho-2 supplement-1
+#Column	TYC1	(I4)		[ucd=meta.id.part;meta.main]
+#Column	TYC2	(I5)		[ucd=meta.id.part;meta.main]
+#Column	TYC3	(I1)		[ucd=meta.id.part;meta.main]
+#Column	RA(ICRS)	(F12.8)		[ucd=pos.eq.ra;meta.main]
+#Column	DE(ICRS)	(F12.8)		[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	BTmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	VTmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	HIP	(I6)		[ucd=meta.id]
+#Table	I_259_suppl_2:
+#Name: I/259/suppl_2
+#Title: The Tycho-2 supplement-2
+#Column	TYC1	(I4)		[ucd=meta.id.part;meta.main]
+#Column	TYC2	(I5)		[ucd=meta.id.part;meta.main]
+#Column	TYC3	(I1)		[ucd=meta.id.part;meta.main]
+#Column	RA(ICRS)	(F12.8)		[ucd=pos.eq.ra;meta.main]
+#Column	DE(ICRS)	(F12.8)		[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	BTmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	VTmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	HIP	(I6)		[ucd=meta.id]
+
+#RESOURCE=yCat_1267
+#Name: I/267
+#Title: The APM-North Catalogue (McMahon+, 2000)
+#INFO	ivoid=ivo://cds.vizier/i/267	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/267	    IVOID of underlying data collection
+#INFO	creator=McMahon R.G.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/267	    Dataset landing page
+#INFO	publication_date=2024-08-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_267_out:
+#Name: I/267/out
+#Title: Output
+#Column	APM-ID	(a14)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	rmag	(F5.2)		[ucd=phot.mag;obs.image]
+#Column	l_rmag	(A1)		[ucd=meta.code.error]
+#Column	rClass	(I2)		[ucd=meta.code.class]
+#Column	rStel	(F6.2)		[ucd=stat.value]
+#Column	rDiam	(F6.1)		[ucd=phys.angSize;instr.plate]
+#Column	rEll	(F5.2)		[ucd=src.ellipticity;instr.plate]
+#Column	bmag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	l_bmag	(A1)		[ucd=meta.code.error]
+#Column	bClass	(I2)		[ucd=meta.code.class]
+#Column	bStel	(F6.2)		[ucd=stat.value]
+#Column	bDiam	(F6.1)		[ucd=phys.angSize;instr.plate]
+#Column	b-r	(F6.2)		[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	Mflag	(A1)		[ucd=meta.code]
+
+#RESOURCE=yCat_1275
+#Name: I/275
+#Title: The AC 2000.2 Catalogue (Urban+ 2001)
+#INFO	ivoid=ivo://cds.vizier/i/275	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/275	    IVOID of underlying data collection
+#INFO	creator=Urban S.E.	    First author or institution
+#INFO	cites=bibcode:1998AJ....115.1212U	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=1998	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/275	    Dataset landing page
+#INFO	publication_date=2017-08-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_275_ac2002:
+#Name: I/275/ac2002
+#Title: Combined table from original tables
+#Column	RAJ2000	(A12)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(A12)		[ucd=pos.eq.dec;meta.main]
+#Column	Bmag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	mEp	(F8.3)		[ucd=time.epoch]
+#Column	e_RAJ2000	(F6.3)		[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F6.3)		[ucd=stat.error;pos.eq.dec]
+#Column	ACnum	(I8)		[ucd=meta.id;meta.main]
+#Column	TYC2	(A12)		[ucd=meta.id]
+#Column	Vmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+RAJ2000	DEJ2000	Bmag	mEp	e_RAJ2000	e_DEJ2000	ACnum	TYC2	Vmag
+------------	------------	-----	--------	------	------	--------	------------	------
+05 33 45.874	-07 30 28.97	12.26	1898.097	 0.096	 0.074	 2136814	533300002401	11.365
+
+
+#RESOURCE=yCat_1280
+#Name: I/280B
+#Title: All-sky Compiled Catalogue of 2.5 million stars (Kharchenko+ 2009)
+#INFO	ivoid=ivo://cds.vizier/i/280b	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/280b	    IVOID of underlying data collection
+#INFO	creator=Kharchenko N.V.	    First author or institution
+#INFO	cites=bibcode:2001KFNT...17e.409K	    Article or Data origin sources
+#INFO	journal=KFNT	    Journal name
+#INFO	original_date=2001	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/280B	    Dataset landing page
+#INFO	publication_date=2018-01-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_280B_ascc:
+#Name: I/280B/ascc
+#Title: ASCC-2.5 V3: All-sky Compiled Catalogue of 2.5 million stars, 3rd version
+#Column	RAJ2000	(F12.8)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F12.8)		[ucd=pos.eq.dec;meta.main]
+#Column	Plx	(F7.2)		[ucd=pos.parallax.trig]
+#Column	e_Plx	(F6.2)		[ucd=stat.error;pos.parallax]
+#Column	pmRA	(F8.2)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F8.2)		[ucd=pos.pm;pos.eq.dec]
+#Column	Bmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+#Column	SpType	(a20)		[ucd=src.spType]
+RAJ2000	DEJ2000	Plx	e_Plx	pmRA	pmDE	Bmag	Vmag	Jmag	Hmag	Kmag	SpType
+------------	------------	-------	------	--------	--------	------	------	------	------	------	--------------------
+083.44113533	-07.50804391	       	      	   -0.27	    0.18	12.062	11.274	 9.736	 9.310	 9.187	
+
+
+#RESOURCE=yCat_1284
+#Name: I/284
+#Title: The USNO-B1.0 Catalog (Monet+ 2003)
+#INFO	ivoid=ivo://cds.vizier/i/284	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/284	    IVOID of underlying data collection
+#INFO	creator=Monet D.G.	    First author or institution
+#INFO	cites=bibcode:2003AJ....125..984M	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2003	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/284	    Dataset landing page
+#INFO	publication_date=2024-08-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_284_out:
+#Name: I/284/out
+#Title: data (around 0+0)
+#Column	USNO-B1.0	(a12)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	e_RAJ2000	(I3)		[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(I3)		[ucd=stat.error;pos.eq.dec]
+#Column	Epoch	(F6.1)		[ucd=time.epoch]
+#Column	pmRA	(I5)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(I5)		[ucd=pos.pm;pos.eq.dec]
+#Column	Ndet	(I1)		[ucd=meta.number]
+#Column	B1mag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	R1mag	(F5.2)		[ucd=phot.mag;em.opt.R]
+#Column	B2mag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	R2mag	(F5.2)		[ucd=phot.mag;em.opt.R]
+#Column	Imag	(F5.2)		[ucd=phot.mag;em.opt.I]
+USNO-B1.0	RAJ2000	DEJ2000	e_RAJ2000	e_DEJ2000	Epoch	pmRA	pmDE	Ndet	B1mag	R1mag	B2mag	R2mag	Imag
+------------	----------	----------	---	---	------	-----	-----	-	-----	-----	-----	-----	-----
+0824-0085624	083.441134	-07.508045	  0	  0	2000.0	   -2	    0	0	12.14	10.83	11.69	10.79	10.42
+
+
+#RESOURCE=yCat_1297
+#Name: I/297
+#Title: NOMAD Catalog (Zacharias+ 2005)
+#INFO	ivoid=ivo://cds.vizier/i/297	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/297	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2004AAS...205.4815Z	    Article or Data origin sources
+#INFO	journal=AAS	    Journal name
+#INFO	original_date=2004	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/297	    Dataset landing page
+#INFO	publication_date=2024-09-26	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_297_out:
+#Name: I/297/out
+#Title: Example of the an output of NOMAD-1
+#Column	NOMAD1	(a12)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)		[ucd=pos.eq.dec;meta.main]
+#Column	YM	(A2)		[ucd=meta.note]
+#Column	r	(A1)		[ucd=meta.ref;pos.frame]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F5.1)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F8.1)		[ucd=meta.ref]
+#Column	e_pmDE	(F5.1)		[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Bmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	r_Bmag	(A1)		[ucd=meta.ref;pos.frame]
+#Column	Vmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	r_Vmag	(A1)		[ucd=meta.ref;pos.frame]
+#Column	Rmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	r_Rmag	(A1)		[ucd=meta.ref;pos.frame]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+#Column	R	(A1)		[ucd=meta.note]
+NOMAD1	RAJ2000	DEJ2000	YM	r	pmRA	e_pmRA	pmDE	e_pmDE	Bmag	r_Bmag	Vmag	r_Vmag	Rmag	r_Rmag	Jmag	Hmag	Kmag	R
+------------	-----------	-----------	--	-	-------	-----	--------	-----	------	-	------	-	------	-	------	------	------	-
+0824-0086017	083.4411375	-07.5080372	YM	C	   -0.1	  1.4	     0.4	  1.4	12.044	T	11.284	T	10.790	B	 9.736	 9.311	 9.188	
+
+
+#RESOURCE=yCat_1304
+#Name: I/304
+#Title: Carlsberg Meridian Catalog 14 (CMC14) (CMC, 2006)
+#INFO	ivoid=ivo://cds.vizier/i/304	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/304	    IVOID of underlying data collection
+#INFO	creator=Copenhagen University Obs.	    First author or institution
+#INFO	cites=bibcode:2006yCat.1304....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2006	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/304	    Dataset landing page
+#INFO	publication_date=2025-10-24	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_304_out:
+#Name: I/304/out
+#Title: catalog output (6'x6' centered on 0+0)
+#Column	CMC14	(a15)		[ucd=meta.id;meta.main]
+#Column	RAICRS	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	f_CMC14	(A1)		[ucd=meta.code]
+#Column	r'mag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	Nt	(I2)		[ucd=meta.number]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	Ksmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+CMC14	RAICRS	DEICRS	f_CMC14	r'mag	Nt	Jmag	Hmag	Ksmag
+---------------	----------	----------	-	------	--	------	------	------
+053345.8-073028	083.441137	-07.508039	 	11.244	 1	 9.736	 9.311	 9.188
+
+
+#RESOURCE=yCat_1305
+#Name: I/305
+#Title: The Guide Star Catalog, Version 2.3.2 (GSC2.3) (STScI, 2006)
+#INFO	ivoid=ivo://cds.vizier/i/305	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/305	    IVOID of underlying data collection
+#INFO	creator=Lasker B.	    First author or institution
+#INFO	cites=bibcode:2008AJ....136..735L	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/305	    Dataset landing page
+#INFO	publication_date=2025-10-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_305_out:
+#Name: I/305/out
+#Title: records of GSC2.3.2 (near 0+0)
+#Column	GSC2.3	(a10)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	Epoch	(F8.3)		[ucd=time.epoch]
+#Column	Fmag	(F5.2)		[ucd=phot.mag;em.opt.R]
+#Column	jmag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F5.2)		[ucd=phot.mag;em.opt.V]
+#Column	Nmag	(F5.2)		[ucd=phot.mag;em.IR.8-15um]
+#Column	Class	(I1)		[ucd=meta.code.class]
+#Column	a	(F8.2)		[ucd=phys.angSize;src]
+#Column	e	(F5.2)		[ucd=src.orbital.eccentricity]
+GSC2.3	RAJ2000	DEJ2000	Epoch	Fmag	jmag	Vmag	Nmag	Class	a	e
+----------	----------	----------	--------	-----	-----	-----	-----	-	--------	-----
+S1RM000258	083.441135	-07.508042	2000.000	     	     	11.36	     	0	        	
+
+
+#RESOURCE=yCat_1312
+#Name: I/312
+#Title: PPMX Catalog of positions and proper motions (Roeser+ 2008)
+#INFO	ivoid=ivo://cds.vizier/i/312	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/312	    IVOID of underlying data collection
+#INFO	creator=Roeser S.	    First author or institution
+#INFO	cites=bibcode:2008A&A...488..401R	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/312	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_312_sample:
+#Name: I/312/sample
+#Title: PPMX Sample
+#Column	PPMX	(a16)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F7.2)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F8.2)		[ucd=pos.pm;pos.eq.dec]
+#Column	Cmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	Rmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+#Column	Nobs	(I2)		[ucd=meta.number]
+#Column	P	(A1)		[ucd=meta.code]
+#Column	sub	(A1)		[ucd=meta.id]
+PPMX	RAJ2000	DEJ2000	pmRA	pmDE	Cmag	Rmag	Jmag	Hmag	Kmag	Nobs	P	sub
+----------------	----------	----------	-------	--------	------	------	------	------	------	--	-	-
+053345.8-073028 	083.441136	-07.508038	  -0.06	    0.23	11.920	11.005	 9.736	 9.311	 9.188	 8	 	S
+
+
+#RESOURCE=yCat_1317
+#Name: I/317
+#Title: The PPMXL Catalog (Roeser+ 2010)
+#INFO	ivoid=ivo://cds.vizier/i/317	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/317	    IVOID of underlying data collection
+#INFO	creator=Roeeser S.	    First author or institution
+#INFO	cites=bibcode:2010AJ....139.2440R	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2010	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/317	    Dataset landing page
+#INFO	publication_date=2024-10-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_317_sample:
+#Name: I/317/sample
+#Title: Example of formatted output
+#Column	RAJ2000	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+#Column	b1mag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	b2mag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	r1mag	(F5.2)		[ucd=phot.mag;em.opt.R]
+#Column	r2mag	(F5.2)		[ucd=phot.mag;em.opt.R]
+#Column	imag	(F5.2)		[ucd=phot.mag;em.opt.I]
+#Column	No	(I2)		[ucd=meta.number]
+#Column	fl	(I2)		[ucd=meta.note]
+RAJ2000	DEJ2000	pmRA	pmDE	Jmag	Kmag	b1mag	b2mag	r1mag	r2mag	imag	No	fl
+----------	----------	-------	-------	------	------	-----	-----	-----	-----	-----	--	--
+083.441136	-07.508038	   -0.1	    0.2	 9.736	 9.188	11.92	12.06	11.01	     	11.28	 8	 2
+
+
+#RESOURCE=yCat_1319
+#Name: I/319
+#Title: XPM Catalog of positions and proper motions (Fedorov+ 2011)
+#INFO	ivoid=ivo://cds.vizier/i/319	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/319	    IVOID of underlying data collection
+#INFO	creator=Fedorov P.	    First author or institution
+#INFO	cites=bibcode:2011MNRAS.416..403F	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2011	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/319	    Dataset landing page
+#INFO	publication_date=2025-03-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2000.000:	ICRS
+#Table	I_319_xpm:
+#Name: I/319/xpm
+#Title: formatted catalog (on a total of 313,610,083 sources)
+#Column	ID	(a15)		[ucd=meta.id;meta.main]
+#Column	RAICRS	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	pmRAp	(F9.2)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDEp	(F9.2)		[ucd=pos.pm;pos.eq.dec]
+#Column	pmRAx	(F9.2)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDEx	(F9.2)		[ucd=pos.pm;pos.eq.dec]
+#Column	Fmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	Bjmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	Nmag	(F6.3)		[ucd=phot.mag;em.opt.I]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)		[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)		[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)		[ucd=stat.error;phot.mag]
+#Column	2Mkey	(I10)		[ucd=meta.id]
+#Column	Bmag	(F4.1)		[ucd=phot.mag;em.opt.B]
+#Column	Rmag	(F4.1)		[ucd=phot.mag;em.opt.R]
+#Column	Fld	(I4)		[ucd=meta.id;obs.field]
+#Column	dT	(F9.6)		[ucd=time.interval]
+#Column	fg	(I1)		[ucd=meta.code]
+#Column	fs	(I1)		[ucd=meta.code]
+#Column	M	(A1)		[ucd=meta.ref.url]
+ID	RAICRS	DEICRS	pmRAp	pmDEp	pmRAx	pmDEx	Fmag	Bjmag	Vmag	Nmag	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	2Mkey	Bmag	Rmag	Fld	dT	fg	fs	M
+---------------	----------	----------	---------	---------	---------	---------	------	------	------	------	------	------	------	------	------	------	----------	----	----	----	---------	-	-	-
+XPM 164-0060493	083.441126	-07.508035	     5.04	     0.10	     4.55	     0.25	      	      	      	      	 9.736	 0.022	 9.311	 0.028	 9.188	 0.019	1194863686	12.0	11.5	 659	45.017654	0	0	M
+
+
+#RESOURCE=yCat_1322
+#Name: I/322A
+#Title: UCAC4 Catalogue (Zacharias+, 2012)
+#INFO	ivoid=ivo://cds.vizier/i/322a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/322a	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2013AJ....145...44Z	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2013	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/322A	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_322A_out:
+#Name: I/322A/out
+#Title: UCAC4 output (out of 113780093 stars)
+#Column	UCAC4	(a10)		[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)		[ucd=pos.eq.dec;meta.main]
+#Column	ePos	(I4)		[ucd=stat.error;pos]
+#Column	f.mag	(F6.3)		[ucd=phot.mag;em.opt]
+#Column	of	(I1)		[ucd=meta.code]
+#Column	db	(I2)		[ucd=meta.code]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+#Column	Bmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	rmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)		[ucd=phot.mag;em.opt.I]
+#Column	H	(I1)		[ucd=meta.code]
+#Column	A	(I1)		[ucd=meta.code]
+#Column	b	(I1)		[ucd=meta.code]
+#Column	h	(I1)		[ucd=meta.code]
+#Column	Z	(I1)		[ucd=meta.code]
+#Column	B	(I1)		[ucd=meta.code]
+#Column	L	(I1)		[ucd=meta.code]
+#Column	N	(I1)		[ucd=meta.code]
+#Column	S	(I1)		[ucd=meta.code]
+UCAC4	RAJ2000	DEJ2000	ePos	f.mag	of	db	pmRA	pmDE	Jmag	Kmag	Bmag	Vmag	rmag	imag	H	A	b	h	Z	B	L	N	S
+----------	-----------	-----------	----	------	-	--	-------	-------	------	------	------	------	------	------	-	-	-	-	-	-	-	-	-
+413-010219	083.4411415	-07.5080389	  26	11.174	0	 0	    1.8	   -1.8	 9.736	 9.188	12.094	11.333	11.077	10.846	3	1	0	0	0	0	0	1	1
+
+
+#RESOURCE=yCat_1324
+#Name: I/324
+#Title: The Initial Gaia Source List (IGSL) (Smart, 2013)
+#INFO	ivoid=ivo://cds.vizier/i/324	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/324	    IVOID of underlying data collection
+#INFO	creator=Smart R.L.	    First author or institution
+#INFO	cites=bibcode:2014A&A...570A..87S	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/324	    Dataset landing page
+#INFO	publication_date=2025-10-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_324_igsl3:
+#Name: I/324/igsl3
+#Title: the IGSL3 data release
+#Column	RAJ2000	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	e_RAJ2000	(F6.3)		[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F6.3)		[ucd=stat.error;pos.eq.dec]
+#Column	magBJ	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	e_magBJ	(F6.3)		[ucd=stat.error]
+#Column	magRF	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	e_magRF	(F6.3)		[ucd=stat.error]
+#Column	magG	(F6.3)		[ucd=phot.mag]
+#Column	e_magG	(F6.3)		[ucd=stat.error]
+#Column	magGrvs	(F6.3)		[ucd=phot.mag]
+#Column	e_magGrvs	(F6.3)		[ucd=stat.error]
+#Column	alphaEpoch	(F9.4)		[ucd=time.epoch]
+#Column	deltaEpoch	(F9.4)		[ucd=time.epoch]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.1)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.1)		[ucd=stat.error;pos.pm;pos.eq.dec]
+
+#RESOURCE=yCat_1327
+#Name: I/327
+#Title: Carlsberg Meridian Catalog 15 (CMC15) (CMC, 2011)
+#INFO	ivoid=ivo://cds.vizier/i/327	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/327	    IVOID of underlying data collection
+#INFO	creator=Niels Bohr Institute	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/327	    Dataset landing page
+#INFO	publication_date=2024-01-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_327_cmc15:
+#Name: I/327/cmc15
+#Title: catalog output
+#Column	CMC15	(a15)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)		[ucd=pos.eq.dec;meta.main]
+#Column	r'mag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	pflag	(A1)		[ucd=meta.code.error]
+#Column	Nt	(I2)		[ucd=meta.number]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	Ksmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+CMC15	RA_ICRS	DE_ICRS	r'mag	pflag	Nt	Jmag	Hmag	Ksmag
+---------------	----------	----------	------	-	--	------	------	------
+053345.8-073028	083.441137	-07.508040	11.244	:	 1	 9.736	 9.311	 9.188
+
+
+#RESOURCE=yCat_1329
+#Name: I/329
+#Title: URAT1 Catalog (Zacharias+ 2015)
+#INFO	ivoid=ivo://cds.vizier/i/329	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/329	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2015AJ....150..101Z	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/329	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_329_urat1:
+#Name: I/329/urat1
+#Title: URAT1 catalog
+#Column	URAT1	(a10)		[ucd=meta.id;meta.main]
+#Column	RAICRS	(F11.7)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F11.7)		[ucd=pos.eq.dec;meta.main]
+#Column	Epoch	(F8.3)		[ucd=time.epoch;obs;stat.mean]
+#Column	f.mag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	e_f.mag	(F6.3)		[ucd=stat.error]
+#Column	pmRA	(F6.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F6.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+#Column	Bmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	gmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)		[ucd=phot.mag;em.opt.I]
+
+#RESOURCE=yCat_1337
+#Name: I/337
+#Title: Gaia DR1 (Gaia Collaboration, 2016)
+#INFO	ivoid=ivo://cds.vizier/i/337	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/337	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2016A&A...595A...1G	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/337	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1337	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2015.000:	ICRS
+#Table	I_337_gaia:
+#Name: I/337/gaia
+#Title: GaiaSource data
+#Column	RA_ICRS	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F6.3)		[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F6.3)		[ucd=stat.error;pos.eq.dec]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	Plx	(F6.2)		[ucd=pos.parallax]
+#Column	pmRA	(F9.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	RADEcor	(F6.3)		[ucd=stat.correlation]
+#Column	Dup	(I1)		[ucd=meta.code]
+#Column	<FG>	(E11.4)		[ucd=phot.flux;stat.mean;em.opt]
+#Column	e_<FG>	(E11.4)		[ucd=stat.error]
+#Column	<Gmag>	(F6.3)		[ucd=phot.mag;stat.mean;em.opt]
+#Column	Var	(a13)		[ucd=meta.code;src.var]
+#Table	I_337_tgas:
+#Name: I/337/tgas
+#Title: TGAS: Subset of GaiaSource comprising those stars in the Hipparcos and Tycho-2 Catalogues for which a full 5-parameter astrometric solution has been possible in Gaia Data Release (TgasSource)
+#Column	HIP	(I6)		[ucd=meta.id.cross]
+#Column	TYC2	(A12)		[ucd=meta.id.cross]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F6.3)		[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F6.3)		[ucd=stat.error;pos.eq.dec]
+#Column	Plx	(F6.2)		[ucd=pos.parallax]
+#Column	e_Plx	(F5.2)		[ucd=stat.error;pos.parallax]
+#Column	pmRA	(F9.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Dup	(I1)		[ucd=meta.code]
+#Column	<FG>	(F15.5)		[ucd=phot.flux;stat.mean;em.opt]
+#Column	e_<FG>	(F13.5)		[ucd=stat.error]
+#Column	<Gmag>	(F6.3)		[ucd=phot.mag;stat.mean;em.opt]
+#Column	Var	(A13)		[ucd=meta.code;src.var]
+#Column	_RA.icrs	(F14.10)		[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F14.10)		[ucd=pos.eq.dec]
+HIP	TYC2	Source	RA_ICRS	e_RA_ICRS	DE_ICRS	e_DE_ICRS	Plx	e_Plx	pmRA	e_pmRA	pmDE	e_pmDE	Dup	<FG>	e_<FG>	<Gmag>	Var	_RA.icrs	_DE.icrs
+------	------------	-------------------	--------------	------	--------------	------	------	-----	---------	------	---------	------	-	---------------	-------------	------	-------------	--------------	--------------
+      	5333-24-1   	3016449196627625088	083.4411341573	 0.592	-07.5080368298	 0.645	  2.91	 0.34	   -0.104	 1.199	   -1.005	 1.245	1	   619080.78666	   2907.40222	11.045	NOT_AVAILABLE	083.4411345944	-07.5080326423
+
+#Table	I_337_tgasptyc:
+#Name: I/337/tgasptyc
+#Title: TGAS supplement with BT and VT magnitudes
+#Column	HIP	(I6)		[ucd=meta.id.cross]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F6.3)		[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F6.3)		[ucd=stat.error;pos.eq.dec]
+#Column	Plx	(F6.2)		[ucd=pos.parallax]
+#Column	e_Plx	(F5.2)		[ucd=stat.error;pos.parallax]
+#Column	pmRA	(F9.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Dup	(I1)		[ucd=meta.code]
+#Column	<FG>	(F15.5)		[ucd=phot.flux;stat.mean;em.opt]
+#Column	e_<FG>	(F13.5)		[ucd=stat.error]
+#Column	<Gmag>	(F6.3)		[ucd=phot.mag;stat.mean;em.opt]
+#Column	Var	(A13)		[ucd=meta.code;src.var]
+#Column	TYC	(A12)		[ucd=meta.id.cross]
+#Column	BTmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	VTmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	_RA.icrs	(F14.10)		[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F14.10)		[ucd=pos.eq.dec]
+HIP	Source	RA_ICRS	e_RA_ICRS	DE_ICRS	e_DE_ICRS	Plx	e_Plx	pmRA	e_pmRA	pmDE	e_pmDE	Dup	<FG>	e_<FG>	<Gmag>	Var	TYC	BTmag	VTmag	_RA.icrs	_DE.icrs
+------	-------------------	--------------	------	--------------	------	------	-----	---------	------	---------	------	-	---------------	-------------	------	-------------	------------	------	------	--------------	--------------
+      	3016449196627625088	083.4411341573	 0.592	-07.5080368298	 0.645	  2.91	 0.34	   -0.104	 1.199	   -1.005	 1.245	1	   619080.78666	   2907.40222	11.045	NOT_AVAILABLE	5333-24-1   	12.259	11.365	083.4411345944	-07.5080326423
+
+#Table	I_337_cepheid:
+#Name: I/337/cepheid
+#Title: Cepheid stars identified in table VariableSummary as classification="CEP"
+#Column	LC	(A2)		[ucd=meta.ref.url]
+#Column	fov	(A3)		[ucd=meta.ref.url]
+#Column	TBest	(A5)		[ucd=meta.code.class;src.class]
+#Column	TBest2	(a6)		[ucd=meta.code.class;src.class]
+#Column	Mbest	(A14)		[ucd=meta.code.class;src.class]
+#Column	Source	(A19)		[ucd=meta.id;meta.main]
+#Column	P1	(F11.8)		[ucd=time.period]
+#Column	EpG	(F13.8)		[ucd=time.epoch]
+#Column	<Gmag>	(F7.4)		[ucd=phot.mag;stat.mean;em.opt]
+#Column	AmpG	(F6.3)		[ucd=src.var.amplitude;em.opt]
+#Column	NHP1	(I1)		[ucd=meta.number]
+#Column	R21G	(F6.3)		[ucd=stat.Fourier]
+#Column	phi21G	(F6.3)		[ucd=stat.Fourier]
+#Column	RA_ICRS	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	Simbad	(a6)		[ucd=meta.ref.url]
+#Table	I_337_rrlyrae:
+#Name: I/337/rrlyrae
+#Title: RRLyrae stars identified in table VariableSummary as classification="RRLYR" (Rrlyrae)
+#Column	LC	(A2)		[ucd=meta.ref.url]
+#Column	fov	(A3)		[ucd=meta.ref.url]
+#Column	TBest	(A4)		[ucd=meta.code.class;src.class]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	P1	(F11.8)		[ucd=time.period]
+#Column	EpG	(F13.8)		[ucd=time.epoch]
+#Column	<Gmag>	(F6.3)		[ucd=phot.mag;stat.mean;em.opt]
+#Column	AmpG	(F6.3)		[ucd=src.var.amplitude;em.opt]
+#Column	NHP1	(I1)		[ucd=meta.number]
+#Column	R21G	(F9.6)		[ucd=stat.Fourier]
+#Column	phi21G	(F9.6)		[ucd=stat.Fourier]
+#Column	RA_ICRS	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	Simbad	(a6)		[ucd=meta.ref.url]
+#Table	I_337_qso:
+#Name: I/337/qso
+#Title: *Auxilliary Quasar Solution for the QSOs that were matched to ICRF2 sources (qso_icrf2)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	Epoch	(F6.1)		[ucd=meta.ref;time.epoch]
+#Column	RA_ICRS	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F6.3)		[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F6.3)		[ucd=stat.error;pos.eq.dec]
+#Column	RADEcor	(F6.3)		[ucd=stat.correlation]
+#Column	<Gmag>	(F6.3)		[ucd=phot.mag;stat.mean;em.opt]
+#Column	Apr	(I1)		[ucd=meta.code]
+#Column	ICRF2	(A16)		[ucd=meta.id.cross]
+#Column	Frot	(I1)		[ucd=meta.code]
+#Column	Simbad	(a6)		[ucd=meta.ref.url]
+
+#RESOURCE=yCat_1339
+#Name: I/339
+#Title: Hot Stuff for One Year (HSOY) (Altmann+, 2017)
+#INFO	ivoid=ivo://cds.vizier/i/339	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/339	    IVOID of underlying data collection
+#INFO	creator=Altmann M.	    First author or institution
+#INFO	cites=bibcode:2017A&A...600L...4A	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/339	    Dataset landing page
+#INFO	publication_date=2024-07-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_339_hsoy:
+#Name: I/339/hsoy
+#Title: The HSOY catalogue (583001653 sources)
+#Column	RAJ2000	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	ipix	(I19)		[ucd=meta.id;meta.main]
+#Column	comp	(I1)		[ucd=meta.code.multip]
+#Column	pmRA	(F9.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+#Column	B1mag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	B2mag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	R1mag	(F5.2)		[ucd=phot.mag;em.opt.R]
+#Column	R2mag	(F5.2)		[ucd=phot.mag;em.opt.R]
+#Column	Imag	(F5.2)		[ucd=phot.mag;em.opt.I]
+#Column	GaiaId	(I19)		[ucd=meta.id]
+#Column	Gmag	(F6.3)		[ucd=phot.mag;em.opt]
+#Column	Clone	(I1)		[ucd=meta.code]
+#Column	Nosc	(I1)		[ucd=meta.note]
+
+#RESOURCE=yCat_1340
+#Name: I/340
+#Title: UCAC5 Catalogue (Zacharias+ 2017)
+#INFO	ivoid=ivo://cds.vizier/i/340	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/340	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2017AJ....153..166Z	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/340	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_340_ucac5:
+#Name: I/340/ucac5
+#Title: UCAC5 catalog (107,758,513 sources)
+#Column	RAJ2000	(F11.7)		[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)		[ucd=pos.eq.dec;meta.main]
+#Column	SrcIDgaia	(I19)		[ucd=meta.id;meta.main]
+#Column	RAgaia	(F11.7)		[ucd=pos.eq.ra]
+#Column	e_RAgaia	(F5.1)		[ucd=stat.error]
+#Column	DEgaia	(F11.7)		[ucd=pos.eq.dec]
+#Column	e_DEgaia	(F4.1)		[ucd=stat.error]
+#Column	Org	(I1)		[ucd=meta.code]
+#Column	Nu	(I2)		[ucd=meta.number]
+#Column	EPucac	(F8.3)		[ucd=time.epoch]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F5.1)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F4.1)		[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Gmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	f.mag	(F6.3)		[ucd=phot.mag;em.opt]
+#Column	Rmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	Jmag	(F6.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)		[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)		[ucd=phot.mag;em.IR.K]
+RAJ2000	DEJ2000	SrcIDgaia	RAgaia	e_RAgaia	DEgaia	e_DEgaia	Org	Nu	EPucac	pmRA	e_pmRA	pmDE	e_pmDE	Gmag	f.mag	Rmag	Jmag	Hmag	Kmag
+-----------	-----------	-------------------	-----------	-----	-----------	----	-	--	--------	-------	-----	-------	----	------	------	------	------	------	------
+083.4411353	-07.5080378	3016449196627625088	 83.4411342	  0.6	 -7.5080369	 0.6	1	 9	2000.249	   -0.3	  1.0	    0.2	 1.0	11.045	11.160	10.790	 9.736	 9.311	 9.188
+
+
+#RESOURCE=yCat_1345
+#Name: I/345
+#Title: Gaia DR2 (Gaia Collaboration, 2018)
+#INFO	ivoid=ivo://cds.vizier/i/345	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/345	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2018A&A...616A...1G	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/345	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1345	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2015.500:	ICRS
+#Table	I_345_gaia2:
+#Name: I/345/gaia2
+#Title: GaiaSource DR2 data
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F7.4)		[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F7.4)		[ucd=stat.error;pos.eq.dec]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	Plx	(F10.4)		[ucd=pos.parallax]
+#Column	e_Plx	(F7.4)		[ucd=stat.error;pos.parallax]
+#Column	pmRA	(F9.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Dup	(I1)		[ucd=meta.code.status]
+#Column	FG	(E11.4)		[ucd=phot.flux;stat.mean;em.opt]
+#Column	e_FG	(E11.4)		[ucd=stat.error;phot.flux;stat.mean]
+#Column	Gmag	(F7.4)		[ucd=phot.mag;stat.mean;em.opt]
+#Column	e_Gmag	(F6.4)		[ucd=stat.error;phot.mag;stat.mean]
+#Column	FBP	(E11.4)		[ucd=phot.flux;stat.mean;em.opt.B]
+#Column	e_FBP	(E11.4)		[ucd=stat.error;phot.flux;stat.mean]
+#Column	BPmag	(F7.4)		[ucd=phot.mag;stat.mean;em.opt.B]
+#Column	e_BPmag	(F6.4)		[ucd=stat.error;phot.mag;stat.mean]
+#Column	FRP	(E11.4)		[ucd=phot.flux.density;em.opt.R]
+#Column	e_FRP	(E11.4)		[ucd=stat.error;phot.flux;stat.mean]
+#Column	RPmag	(F7.4)		[ucd=phot.mag;stat.mean;em.opt.R]
+#Column	e_RPmag	(F6.4)		[ucd=stat.error;phot.mag;stat.mean]
+#Column	BP-RP	(F7.4)		[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	RV	(F7.2)		[ucd=spect.dopplerVeloc.opt;pos.barycenter]
+#Column	e_RV	(F5.2)		[ucd=stat.error;spect.dopplerVeloc.opt;pos.barycenter]
+#Column	Teff	(F7.2)		[ucd=phys.temperature.effective]
+#Column	AG	(F7.4)		[ucd=phys.absorption.gal]
+#Column	E(BP-RP)	(F7.4)		[ucd=phot.color.excess]
+#Column	Rad	(F6.2)		[ucd=phys.size.radius]
+#Column	Lum	(F9.3)		[ucd=phys.luminosity]
+#Table	I_345_rvstdcat:
+#Name: I/345/rvstdcat
+#Title: Mean radial velocities on absolute scale
+#Column	ID	(a22)		[ucd=meta.id]
+#Column	RV	(F8.3)		[ucd=spect.dopplerVeloc.opt;pos.barycenter]
+#Column	e_RV	(F7.4)		[ucd=stat.error]
+#Column	eRV	(F7.4)		[ucd=stat.error]
+#Column	s_RV	(F7.4)		[ucd=stat.stdev]
+#Column	Tbase	(I5)		[ucd=time.epoch]
+#Column	JDm	(I5)		[ucd=time.epoch;stat.mean]
+#Column	N	(I3)		[ucd=meta.number]
+#Column	VC	(A2)		[ucd=meta.ref.url]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	Flag	(A4)		[ucd=meta.code.error]
+#Column	RVS	(F7.2)		[ucd=spect.dopplerVeloc.opt;pos.barycenter]
+#Column	e_RVS	(F5.2)		[ucd=stat.error]
+#Column	o_RVS	(I3)		[ucd=meta.number]
+#Column	2MASS	(A22)		[ucd=meta.id]
+#Column	Jmag	(F7.3)		[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F7.3)		[ucd=stat.error;phot.mag]
+#Column	Hmag	(F7.3)		[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F7.3)		[ucd=stat.error;phot.mag]
+#Column	Kmag	(F7.3)		[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F7.3)		[ucd=stat.error;phot.mag]
+#Column	Qflag	(A3)		[ucd=meta.code.qual]
+#Column	RA_ICRS	(F10.6)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F9.5)		[ucd=pos.eq.dec;meta.main]
+#Column	Epoch	(F6.1)		[ucd=meta.ref;time.epoch]
+#Column	Bmag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F5.2)		[ucd=phot.mag;em.opt.V]
+#Column	SpType	(a15)		[ucd=src.spType]
+#Column	otype	(a14)		[ucd=src.class]
+#Column	Simbad	(a6)		[ucd=meta.ref.url]
+#Table	I_345_cepheid:
+#Name: I/345/cepheid
+#Title: Cepheid stars (vari_cepheid)
+#Column	LC	(A2)		[ucd=meta.ref.url]
+#Column	TBest	(A5)		[ucd=meta.code.class;src.class]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	Pf	(F12.8)		[ucd=src.var;time.period]
+#Column	P1O	(F11.8)		[ucd=src.var;time.period]
+#Column	P2O	(F11.8)		[ucd=src.var;time.period]
+#Column	P3O	(F11.8)		[ucd=src.var;time.period]
+#Column	EpG	(F13.8)		[ucd=time.epoch;stat.max]
+#Column	EpBP	(F13.8)		[ucd=time.epoch;stat.max]
+#Column	EpRP	(F13.8)		[ucd=time.epoch;stat.max]
+#Column	Gmag	(F7.4)		[ucd=phot.mag;em.opt]
+#Column	BPmag	(F7.4)		[ucd=phot.mag;stat.mean;em.opt.B]
+#Column	RPmag	(F7.4)		[ucd=phot.mag;stat.mean;em.opt.R]
+#Column	AmpG	(F9.6)		[ucd=src.var.amplitude;em.opt]
+#Column	AmpBP	(F9.6)		[ucd=src.var.amplitude;em.opt]
+#Column	AmpRP	(F9.6)		[ucd=src.var.amplitude;em.opt]
+#Column	[Fe/H]	(F5.2)		[ucd=phys.abund.Z]
+#Column	R21G	(F8.5)		[ucd=stat.Fourier]
+#Column	R31G	(F8.5)		[ucd=stat.Fourier]
+#Column	phi21G	(F8.5)		[ucd=stat.Fourier]
+#Column	phi31G	(F8.5)		[ucd=stat.Fourier]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Table	I_345_rrlyrae:
+#Name: I/345/rrlyrae
+#Title: RR Lyrae stars (vari_rrlyrae)
+#Column	LC	(A2)		[ucd=meta.ref.url]
+#Column	TBest	(A4)		[ucd=meta.code.class;src.class]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	Pf	(F12.8)		[ucd=src.var;time.period]
+#Column	P1O	(F11.8)		[ucd=src.var;time.period]
+#Column	EpG	(F13.8)		[ucd=time.epoch;stat.max]
+#Column	EpBP	(F13.8)		[ucd=time.epoch;stat.max]
+#Column	EpRP	(F13.8)		[ucd=time.epoch;stat.max]
+#Column	Gmag	(F7.4)		[ucd=phot.mag;em.opt]
+#Column	BPmag	(F7.4)		[ucd=phot.mag;stat.mean;em.opt.B]
+#Column	RPmag	(F7.4)		[ucd=phot.mag;stat.mean;em.opt.R]
+#Column	AmpG	(F9.6)		[ucd=src.var.amplitude;em.opt]
+#Column	AmpBP	(F9.6)		[ucd=src.var.amplitude;em.opt]
+#Column	AmpRP	(F9.6)		[ucd=src.var.amplitude;em.opt]
+#Column	[Fe/H]	(F5.2)		[ucd=phys.abund.Z]
+#Column	R21G	(F8.5)		[ucd=stat.Fourier]
+#Column	R31G	(F8.5)		[ucd=stat.Fourier]
+#Column	phi21G	(F8.5)		[ucd=stat.Fourier]
+#Column	phi31G	(F8.5)		[ucd=stat.Fourier]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Table	I_345_lpv:
+#Name: I/345/lpv
+#Title: Long Period Variable stars (vari\_long\_period_variable)
+#Column	SolID	(I18)		[ucd=meta.id;meta.version]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	MBOL	(F8.4)		[ucd=phot.mag.bol]
+#Column	e_MBOL	(F10.4)		[ucd=phot.mag.bol;stat.error]
+#Column	Flag	(I1)		[ucd=meta.code.status]
+#Column	BolCorr	(F7.4)		[ucd=phot.mag.bc]
+#Column	e_BolCorr	(F7.4)		[ucd=phot.mag.bc;stat.error]
+#Column	Freq	(F9.6)		[ucd=src.var;time.period]
+#Column	e_Freq	(F9.6)		[ucd=src.var;time.period;stat.error]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Table	I_345_varres:
+#Name: I/345/varres
+#Title: Variability classification results of all classifiers, identified by the classifierName column (vari\_classifier_result)
+#Column	SolID	(I18)		[ucd=meta.software]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	Classifier	(A12)		[ucd=meta.software]
+#Column	BClass	(a10)		[ucd=meta.title]
+#Column	BClassScore	(F8.5)		[ucd=meta.code.qual]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Table	I_345_ssoobs:
+#Name: I/345/ssoobs
+#Title: *Solar System object observations (sso_observation)
+#Column	Source	(I11)		[ucd=meta.id;meta.main]
+#Column	MPC	(I6)		[ucd=meta.id.cross]
+#Column	EpochUTC	(F18.13)		[ucd=time.epoch]
+#Column	RAICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	Gmag	(F7.4)		[ucd=em.opt;phot.mag]
+#Column	FG	(D20.13)		[ucd=em.opt;phot.flux;stat.mean]
+
+#RESOURCE=yCat_1346
+#Name: I/346
+#Title: FON Astrographic Catalogue Southern Part (FONAC-S) (Yuldoshev+, 2017)
+#INFO	ivoid=ivo://cds.vizier/i/346	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/346	    IVOID of underlying data collection
+#INFO	creator=Yuldoshev Q.X.	    First author or institution
+#INFO	cites=bibcode:2017KPCB...33..250Y	    Article or Data origin sources
+#INFO	journal=KPCB	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/346	    Dataset landing page
+#INFO	publication_date=2018-04-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_346_fs:
+#Name: I/346/fs
+#Title: Star data (from +02.0 to -20.9 degrees)
+#Column	ID	(I7)		[ucd=meta.number]
+#Column	k	(I2)		[ucd=meta.number]
+#Column	RAJ2000	(F11.7)		[ucd=pos.eq.ra]
+#Column	e_RAJ2000	(F6.3)		[ucd=stat.error]
+#Column	DEJ2000	(F11.7)		[ucd=pos.eq.dec]
+#Column	e_DEJ2000	(F6.3)		[ucd=stat.error;pos.eq.dec]
+#Column	Bmag	(F5.2)		[ucd=phot.mag;em.opt.B]
+#Column	e_Bmag	(F5.2)		[ucd=stat.error;phot.mag;em.opt.B]
+#Column	Epoch	(F8.3)		[ucd=time.epoch]
+#Column	FWHM	(F6.2)		[ucd=phys.angSize]
+#Column	cI	(F7.2)		[ucd=phot.count;em.opt]
+#Column	f.mag	(F6.3)		[ucd=phot.mag;em.opt]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	B4mag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	rmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)		[ucd=phot.mag;em.opt.I]
+ID	k	RAJ2000	e_RAJ2000	DEJ2000	e_DEJ2000	Bmag	e_Bmag	Epoch	FWHM	cI	f.mag	pmRA	pmDE	B4mag	Vmag	rmag	imag
+-------	--	-----------	------	-----------	------	-----	-----	--------	------	-------	------	-------	-------	------	------	------	------
+ 203569	 6	083.4411252	 0.028	-07.5080489	 0.034	12.25	 0.07	1982.199	  9.24	  37.05	11.174	    1.8	   -1.8	12.094	11.333	11.077	10.846
+
+
+#RESOURCE=yCat_1347
+#Name: I/347
+#Title: Distances to 1.33 billion stars in Gaia DR2 (Bailer-Jones+, 2018)
+#INFO	ivoid=ivo://cds.vizier/i/347	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/347	    IVOID of underlying data collection
+#INFO	creator=Bailer-Jones C.A.L.	    First author or institution
+#INFO	cites=bibcode:2018AJ....156...58B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/347	    Dataset landing page
+#INFO	publication_date=2024-01-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_347_gaia2dis:
+#Name: I/347/gaia2dis
+#Title: Estimating distances from parallaxes (1331909727 sources)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	rest	(F21.15)		[ucd=pos.distance;stat.mean]
+#Column	b_rest	(F21.15)		[ucd=pos.distance;stat.min]
+#Column	B_rest	(F21.15)		[ucd=pos.distance;stat.max]
+#Column	rlen	(F16.12)		[ucd=stat.value]
+#Column	ResFlag	(A1)		[ucd=meta.code]
+#Column	ModFlag	(I1)		[ucd=meta.code]
+Source	RA_ICRS	DE_ICRS	rest	b_rest	B_rest	rlen	ResFlag	ModFlag
+-------------------	---------------	---------------	---------------------	---------------------	---------------------	----------------	-	-
+3016449200924716032	083.44113416032	-07.50803697909	  387.193170988650024	  378.947484114733015	  395.798889257040003	536.098790904923	1	1
+
+
+#RESOURCE=yCat_1348
+#Name: I/348
+#Title: Orbital parameters in Milky-Way-like potentials (Mackereth+, 2018)
+#INFO	ivoid=ivo://cds.vizier/i/348	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/348	    IVOID of underlying data collection
+#INFO	creator=Mackereth J.T.	    First author or institution
+#INFO	cites=bibcode:2018PASP..130k4501M	    Article or Data origin sources
+#INFO	journal=PASP	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/348	    Dataset landing page
+#INFO	publication_date=2019-01-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_348_catalog:
+#Name: I/348/catalog
+#Title: Catalog
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	e	(F22.19)		[ucd=src.orbital.eccentricity]
+#Column	zmax	(F23.19)		[ucd=pos.cartesian.z;pos.galactic]
+#Column	n_zmax	(A1)		[ucd=meta.note]
+#Column	rperi	(F26.18)		[ucd=phys.size.radius]
+#Column	n_rperi	(A1)		[ucd=meta.note]
+#Column	rap	(F20.16)		[ucd=phys.size.radius]
+#Column	n_rap	(A1)		[ucd=meta.note]
+#Column	ezmaxCor	(D24.17)		[ucd=stat.correlation]
+#Column	erperiCor	(D24.17)		[ucd=stat.correlation]
+#Column	erapCor	(D24.17)		[ucd=stat.correlation]
+#Column	zmaxrperiCor	(D24.17)		[ucd=stat.correlation]
+#Column	zmaxrapCor	(D24.17)		[ucd=stat.correlation]
+#Column	rperirapCor	(D24.17)		[ucd=stat.correlation]
+#Column	JR	(F28.19)		[ucd=arith.grad;phys.veloc]
+#Column	Lz	(D24.17)		[ucd=phys.angMomentum]
+#Column	JZ	(D23.16)		[ucd=arith.grad;phys.veloc]
+#Column	JRLZCor	(D24.17)		[ucd=stat.correlation]
+#Column	JRJZCor	(D24.17)		[ucd=stat.correlation]
+#Column	LZJZCor	(D24.17)		[ucd=stat.correlation]
+#Column	omegaR	(F24.16)		[ucd=pos.ephem]
+#Column	n_omegaR	(A1)		[ucd=meta.note]
+#Column	omegaphi	(F26.19)		[ucd=pos.ephem]
+#Column	omegaz	(F24.16)		[ucd=pos.ephem]
+#Column	n_omegaz	(A1)		[ucd=meta.note]
+#Column	thetaR	(F24.19)		[ucd=pos.posAng]
+#Column	thetaphi	(F26.20)		[ucd=pos.posAng]
+#Column	thetaz	(F24.19)		[ucd=pos.posAng]
+#Column	Rguide	(D23.16)		[ucd=phys.size.radius]
+#Column	E	(D24.17)		[ucd=src.orbital]
+#Column	E-Ec	(D23.16)		[ucd=phys.energy;arith.diff]
+#Column	_RA.icrs	(F15.11)		[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)		[ucd=pos.eq.dec]
+Source	RA_ICRS	DE_ICRS	e	zmax	n_zmax	rperi	n_rperi	rap	n_rap	ezmaxCor	erperiCor	erapCor	zmaxrperiCor	zmaxrapCor	rperirapCor	JR	Lz	JZ	JRLZCor	JRJZCor	LZJZCor	omegaR	n_omegaR	omegaphi	omegaz	n_omegaz	thetaR	thetaphi	thetaz	Rguide	E	E-Ec	_RA.icrs	_DE.icrs
+-------------------	---------------	---------------	----------------------	-----------------------	-	--------------------------	-	--------------------	-	------------------------	------------------------	------------------------	------------------------	------------------------	------------------------	----------------------------	------------------------	-----------------------	------------------------	------------------------	------------------------	------------------------	-	--------------------------	------------------------	-	------------------------	--------------------------	------------------------	-----------------------	------------------------	-----------------------	---------------	---------------
+3016449200924716032	 83.44113416032	 -7.50803697909	 0.0958691390655325992	  0.1889659836943130000	 	      7.085605184664659717	 	  8.5555938028157907	 	 9.76832332068777953e-01	-9.80725564667584981e-01	 7.08146604250673994e-01	-9.38664792682988969e-01	 7.36609647455072958e-01	-5.59155358862769014e-01	      13.9114696324602000743	 1.70514946608703008e+03	 1.2658328694160701e+00	-8.89730896803181959e-01	 9.95207520725485018e-01	-8.65821751167048959e-01	     38.7433828537775966	 	    28.7725858119776987110	     74.0030493187544067	 	   2.7836947445033599635	    5.36482115325745034795	   3.9120782410092700410	 7.7262200957667098e+00	-8.92836613302564031e-01	 1.3485046995915000e-02	 83.44113416032	 -7.50803697909
+
+
+#RESOURCE=yCat_1349
+#Name: I/349
+#Title: StarHorse, Gaia DR2 photo-astrometric distances (Anders+, 2019)
+#INFO	ivoid=ivo://cds.vizier/i/349	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/349	    IVOID of underlying data collection
+#INFO	creator=Anders F.	    First author or institution
+#INFO	cites=bibcode:2019A&A...628A..94A	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2019	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/349	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_349_starhorse:
+#Name: I/349/starhorse
+#Title: Starhorse catalog
+#Column	RA_ICRS	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	dist50	(F10.6)		[ucd=pos.distance]
+#Column	AV50	(F9.6)		[ucd=phys.absorption]
+#Column	AG50	(F9.6)		[ucd=phys.absorption]
+#Column	teff50	(F8.2)		[ucd=phys.temperature.effective]
+#Column	logg50	(F9.6)		[ucd=phys.gravity]
+#Column	met50	(F9.6)		[ucd=phys.abund.Fe]
+#Column	mass50	(F9.6)		[ucd=phys.mass]
+#Column	ABP50	(F9.6)		[ucd=phys.absorption]
+#Column	ARP50	(F9.6)		[ucd=phys.absorption]
+#Column	BP-RP0	(F9.6)		[ucd=phot.mag.reddFree]
+#Column	MG0	(F10.6)		[ucd=phys.magAbs]
+#Column	XGal	(F11.6)		[ucd=pos.cartesian.x;pos.galactocentric]
+#Column	YGal	(F11.6)		[ucd=pos.cartesian.y;pos.galactocentric]
+#Column	ZGal	(F11.6)		[ucd=src.redshift;pos.galactocentric;pos.cartesian]
+#Column	RGal	(F10.6)		[ucd=pos.distance;pos.galactocentric]
+#Column	ruwe	(F10.6)		[ucd=meta.code.qual]
+
+#RESOURCE=yCat_1350
+#Name: I/350
+#Title: Gaia EDR3 (Gaia Collaboration, 2020)
+#INFO	ivoid=ivo://cds.vizier/i/350	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/350	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2021A&A...649A...1G	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/350	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1350	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-02-23	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Coosys	H_1990.000:	ICRS
+#Table	I_350_gaiaedr3:
+#Name: I/350/gaiaedr3
+#Title: GaiaSource EDR3 data
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F7.4)		[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F7.4)		[ucd=stat.error;pos.eq.dec]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	Plx	(F10.4)		[ucd=pos.parallax.trig]
+#Column	e_Plx	(F7.4)		[ucd=stat.error;pos.parallax.trig]
+#Column	PM	(F9.3)		[ucd=pos.pm;pos.eq]
+#Column	pmRA	(F9.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	RUWE	(F8.3)		[ucd=stat.error]
+#Column	FG	(E11.4)		[ucd=phot.flux;em.opt]
+#Column	e_FG	(E11.4)		[ucd=stat.error;phot.flux;em.opt]
+#Column	Gmag	(F9.6)		[ucd=phot.mag;em.opt]
+#Column	e_Gmag	(F9.6)		[ucd=stat.error;phot.mag;stat.mean]
+#Column	FBP	(E11.4)		[ucd=phot.flux;em.opt.B]
+#Column	e_FBP	(E11.4)		[ucd=stat.error;phot.flux;em.opt.B]
+#Column	BPmag	(F9.6)		[ucd=phot.mag;em.opt.B]
+#Column	e_BPmag	(F9.6)		[ucd=stat.error;phot.mag;stat.mean]
+#Column	FRP	(E11.4)		[ucd=phot.flux;em.opt.R]
+#Column	e_FRP	(E11.4)		[ucd=stat.error;phot.flux;em.opt.R]
+#Column	RPmag	(F9.6)		[ucd=phot.mag;em.opt.R]
+#Column	e_RPmag	(F9.6)		[ucd=stat.error;phot.mag;stat.mean]
+#Column	BP-RP	(F9.6)		[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	RVDR2	(F7.2)		[ucd=spect.dopplerVeloc.opt;em.opt.I]
+#Column	e_RVDR2	(F5.2)		[ucd=stat.error;spect.dopplerVeloc.opt;em.opt.I]
+#Column	Tefftemp	(F6.1)		[ucd=stat.fit.param]
+#Column	loggtemp	(F4.1)		[ucd=stat.fit.param]
+#Column	PS1	(I18)		[ucd=meta.id.cross]
+#Column	SDSSDR13	(I19)		[ucd=meta.id.cross]
+#Column	SkyMapper2	(I9)		[ucd=meta.id.cross]
+#Column	URAT1	(I9)		[ucd=meta.id.cross]
+#Column	GmagCorr	(F9.6)		[ucd=phot.mag;stat.mean;em.opt]
+#Column	e_GmagCorr	(F9.6)		[ucd=stat.error]
+#Column	FGCorr	(E11.4)		[ucd=phot.flux;stat.mean;em.opt]
+#Column	RAJ2000	(F15.11)		[ucd=pos.eq.ra]
+#Column	DEJ2000	(F15.11)		[ucd=pos.eq.dec]
+#Table	I_350_tyc2tdsc:
+#Name: I/350/tyc2tdsc
+#Title: Tycho-2 merged with the TDSC catalog and TDSC supplement
+#Column	IDTyc2	(a14)		[ucd=meta.id;meta.main]
+#Column	RAT	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DET	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F7.1)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)		[ucd=pos.pm;pos.eq.dec]
+#Column	EpRA1990	(F5.2)		[ucd=time.epoch]
+#Column	EpDE1990	(F5.2)		[ucd=time.epoch]
+#Column	CCDM	(A4)		[ucd=meta.code.multip]
+#Column	BTmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	VTmag	(F6.3)		[ucd=phot.mag;em.opt.V]
+#Column	TDSC	(I5)		[ucd=meta.id]
+#Column	WDS	(A12)		[ucd=meta.id.cross]
+#Column	PA	(F5.1)		[ucd=pos.posAng]
+#Column	Sep	(F7.2)		[ucd=pos.angDistance]
+#Column	_RA.icrs	(F15.11)		[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)		[ucd=pos.eq.dec]
+IDTyc2	RAT	DET	pmRA	pmDE	EpRA1990	EpDE1990	CCDM	BTmag	VTmag	TDSC	WDS	PA	Sep	_RA.icrs	_DE.icrs
+--------------	---------------	---------------	-------	-------	-----	-----	----	------	------	-----	------------	-----	-------	---------------	---------------
+5333-24-1     	 83.44113528000	 -7.50804389000	   -0.3	    0.2	 1.72	 1.66	    	12.259	11.365	     	            	     	       	 83.44113443946	 -7.50804333444
+
+#Table	I_350_comscanl:
+#Name: I/350/comscanl
+#Title: *Representation of the Gaia scanning law over the 34 month time period covered by the Gaia Data Release 3
+#Column	JD	(F18.13)		[ucd=time.epoch]
+#Column	BJD-FOV1	(F18.13)		[ucd=time.epoch]
+#Column	BJD-FOV2	(F18.13)		[ucd=time.epoch]
+#Column	OBMT	(I18)		[ucd=time.epoch]
+#Column	RA1	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE1	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	HP1	(I9)		[ucd=pos.healpix]
+#Column	SA1	(D16.9)		[ucd=pos.posAng]
+#Column	RA2deg	(F15.11)		[ucd=pos.eq.ra]
+#Column	DE2deg	(F15.11)		[ucd=pos.eq.dec]
+#Column	HP2	(I9)		[ucd=pos.healpix]
+#Column	SA2	(D16.9)		[ucd=pos.posAng]
+#Column	SolID	(I19)		[ucd=meta.version]
+
+#RESOURCE=yCat_1351
+#Name: I/351
+#Title: The extended Gaia-PS1-SDSS (GPS1+) proper motion catalog (Tian+, 2020)
+#INFO	ivoid=ivo://cds.vizier/i/351	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/351	    IVOID of underlying data collection
+#INFO	creator=Tian H.-J.	    First author or institution
+#INFO	cites=bibcode:2020ApJS..248...28T	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/351	    Dataset landing page
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2010.000:	ICRS
+#Table	I_351_gps1_p:
+#Name: I/351/gps1_p
+#Title: The extended Gaia-PS1-SDSS (GPS1+) proper motion catalog, output (on a total of 390,405,023 sources)
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	rmag	(F9.6)		[ucd=phot.mag;em.opt.R]
+#Column	pmRA	(F13.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F13.3)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmxRA	(F13.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmxRA	(F13.3)		[ucd=stat.error]
+#Column	Chi2RA	(D12.5)		[ucd=stat.fit.chi2]
+#Column	pmGRA	(F8.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F13.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F12.3)		[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	pmxDE	(F13.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmxDE	(F12.3)		[ucd=stat.error]
+#Column	Chi2DE	(D12.5)		[ucd=stat.fit.chi2]
+#Column	pmGDE	(F8.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	Nobs	(I2)		[ucd=meta.number]
+#Column	Flag	(I2)		[ucd=meta.code.error]
+#Column	PS1	(A3)		[ucd=meta.ref.url]
+#Column	Gaia	(A4)		[ucd=meta.ref.url]
+#Column	DR9+DR12	(a8)		[ucd=meta.ref.url]
+#Column	Sloan	(a5)		[ucd=meta.ref.url]
+#Column	2M	(A2)		[ucd=meta.ref.url]
+
+#RESOURCE=yCat_1352
+#Name: I/352
+#Title: Distances to 1.47 billion stars in Gaia EDR3 (Bailer-Jones+, 2021)
+#INFO	ivoid=ivo://cds.vizier/i/352	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/352	    IVOID of underlying data collection
+#INFO	creator=Bailer-Jones C.A.L.	    First author or institution
+#INFO	cites=bibcode:2021AJ....161..147B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/352	    Dataset landing page
+#INFO	publication_date=2024-01-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_352_gedr3dis:
+#Name: I/352/gedr3dis
+#Title: Estimating distances from parallaxes (1467744818 sources)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	rgeo	(F15.8)		[ucd=pos.distance;stat.mean]
+#Column	b_rgeo	(F14.8)		[ucd=pos.distance;stat.min]
+#Column	B_rgeo	(F14.8)		[ucd=pos.distance;stat.max]
+#Column	rpgeo	(F15.8)		[ucd=pos.distance;stat.mean]
+#Column	b_rpgeo	(F14.8)		[ucd=pos.distance;stat.min]
+#Column	B_rpgeo	(F14.8)		[ucd=pos.distance;stat.max]
+#Column	Flag	(I5)		[ucd=meta.code]
+Source	RA_ICRS	DE_ICRS	rgeo	b_rgeo	B_rgeo	rpgeo	b_rpgeo	B_rpgeo	Flag
+-------------------	---------------	---------------	---------------	--------------	--------------	---------------	--------------	--------------	-----
+3016449200924716032	083.44113412113	-07.50803707954	   374.74417100	  369.27087400	  379.71231100	   374.26269500	  368.50482200	  380.53460700	10033
+
+
+#RESOURCE=yCat_1353
+#Name: I/353
+#Title: The Guide Star Catalog, Version 2.4.2 (GSC2.4.2) (STScI, 2020)
+#INFO	ivoid=ivo://cds.vizier/i/353	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/353	    IVOID of underlying data collection
+#INFO	creator=Lasker B.	    First author or institution
+#INFO	cites=bibcode:2008AJ....136..735L	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2008	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/353	    Dataset landing page
+#INFO	publication_date=2024-09-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_353_gsc242:
+#Name: I/353/gsc242
+#Title: records of GSC 2.4.2
+#Column	GSC2	(a10)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	objID	(I15)		[ucd=meta.id;meta.dataset]
+#Column	Epoch	(F8.3)		[ucd=time.epoch]
+#Column	Class	(I1)		[ucd=meta.code.class]
+#Column	Gmag	(F9.6)		[ucd=phot.mag;em.opt]
+#Column	OMag	(F9.6)		[ucd=phot.mag;em.opt.B]
+#Column	Bjmag	(F9.6)		[ucd=phot.mag;em.opt.B]
+#Column	Fpgmag	(F9.6)		[ucd=phot.mag;em.opt.R]
+#Column	Epgmag	(F9.6)		[ucd=phot.mag;em.opt.R]
+#Column	Npgmag	(F9.6)		[ucd=phot.mag;em.opt.I]
+#Column	Umag	(F9.6)		[ucd=phot.mag;em.opt.U]
+#Column	Bmag	(F9.6)		[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F9.6)		[ucd=phot.mag;em.opt.V]
+#Column	umag	(F6.3)		[ucd=phot.mag;em.opt.U]
+#Column	gmag	(F6.3)		[ucd=phot.mag;em.opt.B]
+#Column	rmag	(F6.3)		[ucd=phot.mag;em.opt.R]
+#Column	imag	(F6.3)		[ucd=phot.mag;em.opt.I]
+#Column	zmag	(F6.3)		[ucd=phot.mag;em.opt.I]
+#Column	ymag	(F7.4)		[ucd=phot.mag;em.opt.V]
+#Column	Jmag	(F7.3)		[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F7.3)		[ucd=phot.mag;em.IR.H]
+#Column	Ksmag	(F7.3)		[ucd=phot.mag;em.IR.K]
+#Column	Zmag	(F6.3)		[ucd=phot.mag;em.opt.I]
+#Column	Ymag	(F7.3)		[ucd=phot.mag;em.IR.J]
+#Column	W1mag	(F6.3)		[ucd=phot.mag;em.IR.3-4um]
+#Column	W2mag	(F6.3)		[ucd=phot.mag;em.IR.4-8um]
+#Column	W3mag	(F6.3)		[ucd=phot.flux.density;em.IR.8-15um]
+#Column	W4mag	(F6.3)		[ucd=phot.flux.density;em.IR.15-30um]
+#Column	FUVmag	(F6.3)		[ucd=phot.mag;em.UV]
+#Column	NUVmag	(F6.3)		[ucd=phot.mag;em.UV]
+#Column	a	(F9.3)		[ucd=phys.angSize]
+#Column	e	(F6.3)		[ucd=src.orbital.eccentricity]
+#Column	PA	(F5.1)		[ucd=pos.posAng;instr.det]
+
+#RESOURCE=yCat_1354
+#Name: I/354
+#Title: StarHorse2, Gaia EDR3 photo-astrometric distances (Anders+, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/354	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/354	    IVOID of underlying data collection
+#INFO	creator=Anders F.	    First author or institution
+#INFO	cites=bibcode:2022A&A...658A..91A	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/354	    Dataset landing page
+#INFO	publication_date=2024-02-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_354_starhorse2021:
+#Name: I/354/starhorse2021
+#Title: First 1000 lines as an example, Starhorse 2021
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F14.10)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F14.10)		[ucd=pos.eq.dec;meta.main]
+#Column	mass50	(F9.6)		[ucd=phys.mass]
+#Column	teff50	(F8.2)		[ucd=phys.temperature.effective]
+#Column	logg50	(F9.6)		[ucd=phys.gravity]
+#Column	met50	(F9.6)		[ucd=phys.abund.Z]
+#Column	dist50	(F11.6)		[ucd=pos.distance]
+#Column	AV50	(F9.6)		[ucd=phys.absorption.gal]
+#Column	fidelity	(F9.6)		[ucd=meta.code]
+#Column	XGal	(F11.6)		[ucd=pos.cartesian.x;pos.galactocentric]
+#Column	YGal	(F11.6)		[ucd=pos.cartesian.y;pos.galactocentric]
+#Column	ZGal	(F11.6)		[ucd=src.redshift;pos.galactocentric;pos.cartesian]
+#Column	RGal	(F11.6)		[ucd=pos.distance;pos.galactocentric]
+#Column	BP/RPCorr	(F19.10)		[ucd=phot.flux;arith.ratio]
+#Column	AG50	(F9.6)		[ucd=phys.absorption]
+#Column	ABP50	(F9.6)		[ucd=phys.absorption]
+#Column	ARP50	(F9.6)		[ucd=phys.absorption]
+#Column	GMAG0	(F9.6)		[ucd=phys.magAbs]
+#Column	BP-RP0	(F9.6)		[ucd=phot.mag.reddFree]
+
+#RESOURCE=yCat_1355
+#Name: I/355
+#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/355	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1355....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1355	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-12-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	I_355_gaiadr3:
+#Name: I/355/gaiadr3
+#Title: Gaia DR3 source catalog (1811709771 sources)
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	e_RA_ICRS	(F7.4)		[ucd=stat.error;pos.eq.ra]
+#Column	e_DE_ICRS	(F7.4)		[ucd=stat.error;pos.eq.dec]
+#Column	Plx	(F9.4)		[ucd=pos.parallax.trig]
+#Column	e_Plx	(F7.4)		[ucd=stat.error;pos.parallax.trig]
+#Column	PM	(F9.3)		[ucd=pos.pm;pos.eq]
+#Column	pmRA	(F9.3)		[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)		[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)		[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	RUWE	(F7.3)		[ucd=stat.error]
+#Column	FG	(F16.5)		[ucd=phot.flux;em.opt]
+#Column	e_FG	(E11.4)		[ucd=stat.error;phot.flux;em.opt]
+#Column	Gmag	(F9.6)		[ucd=phot.mag;em.opt]
+#Column	FBP	(E11.4)		[ucd=phot.flux;em.opt.B]
+#Column	e_FBP	(E11.4)		[ucd=stat.error;phot.flux;em.opt.B]
+#Column	BPmag	(F9.6)		[ucd=phot.mag;em.opt.B]
+#Column	FRP	(E11.4)		[ucd=phot.flux;em.opt.R]
+#Column	e_FRP	(E11.4)		[ucd=stat.error;phot.flux;em.opt.R]
+#Column	RPmag	(F9.6)		[ucd=phot.mag;em.opt.R]
+#Column	BP-RP	(F9.6)		[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	RV	(F7.2)		[ucd=spect.dopplerVeloc.opt;em.opt.I]
+#Column	e_RV	(F5.2)		[ucd=stat.error;spect.dopplerVeloc.opt;em.opt.I]
+#Column	Vbroad	(F8.4)		[ucd=spect.dopplerVeloc.opt;em.opt.I]
+#Column	GRVSmag	(F9.6)		[ucd=phot.mag;em.opt]
+#Column	QSO	(I1)		[ucd=meta.code.status]
+#Column	Gal	(I1)		[ucd=meta.code.status]
+#Column	NSS	(I1)		[ucd=meta.code.status]
+#Column	XPcont	(I1)		[ucd=meta.code.status]
+#Column	XPsamp	(I1)		[ucd=meta.code.status]
+#Column	RVS	(I1)		[ucd=meta.code.status]
+#Column	EpochPh	(I1)		[ucd=meta.code.status]
+#Column	EpochRV	(I1)		[ucd=meta.code.status]
+#Column	MCMCGSP	(I1)		[ucd=meta.code.status]
+#Column	MCMCMSC	(I1)		[ucd=meta.code.status]
+#Column	And	(I1)		[ucd=meta.code.status]
+#Column	Teff	(F7.1)		[ucd=phys.temperature.effective]
+#Column	logg	(F7.4)		[ucd=phys.gravity]
+#Column	[Fe/H]	(F7.4)		[ucd=phys.abund.Z]
+#Column	Dist	(F10.4)		[ucd=pos.distance;pos.eq]
+#Column	A0	(F7.4)		[ucd=phys.absorption;em.opt]
+#Column	HIP	(I6)		[ucd=meta.number;phys.atmol.number]
+#Column	PS1	(I18)		[ucd=meta.id.cross]
+#Column	SDSS13	(I19)		[ucd=meta.id.cross]
+#Column	SKYM2	(I9)		[ucd=meta.id.cross]
+#Column	TYC2	(a12)		[ucd=meta.id.cross]
+#Column	URAT1	(a15)		[ucd=meta.id.cross]
+#Column	AllWISE	(a19)		[ucd=meta.id.cross]
+#Column	APASS9	(I8)		[ucd=meta.id.cross]
+#Column	GSC23	(a10)		[ucd=meta.id.cross]
+#Column	RAVE5	(a16)		[ucd=meta.id.cross]
+#Column	2MASS	(a17)		[ucd=meta.id.cross]
+#Column	RAVE6	(a21)		[ucd=meta.id.cross]
+#Column	RAJ2000	(F15.11)		[ucd=pos.eq.ra]
+#Column	DEJ2000	(F15.11)		[ucd=pos.eq.dec]
+RA_ICRS	DE_ICRS	Source	e_RA_ICRS	e_DE_ICRS	Plx	e_Plx	PM	pmRA	e_pmRA	pmDE	e_pmDE	RUWE	FG	e_FG	Gmag	FBP	e_FBP	BPmag	FRP	e_FRP	RPmag	BP-RP	RV	e_RV	Vbroad	GRVSmag	QSO	Gal	NSS	XPcont	XPsamp	RVS	EpochPh	EpochRV	MCMCGSP	MCMCMSC	And	Teff	logg	[Fe/H]	Dist	A0	HIP	PS1	SDSS13	SKYM2	TYC2	URAT1	AllWISE	APASS9	GSC23	RAVE5	2MASS	RAVE6	RAJ2000	DEJ2000
+---------------	---------------	-------------------	-------	-------	---------	-------	---------	---------	------	---------	------	-------	----------------	-----------	---------	-----------	-----------	---------	-----------	-----------	---------	---------	-------	-----	--------	---------	-	-	-	-	-	-	-	-	-	-	-	-------	-------	-------	----------	-------	------	------------------	-------------------	---------	------------	---------------	-------------------	--------	----------	----------------	-----------------	---------------------	---------------	---------------
+083.44113412113	-07.50803707954	3016449200924716032	 0.0329	 0.0281	   2.6363	 0.0460	    0.853	   -0.468	 0.043	   -0.713	 0.033	  2.713	    660552.11299	 6.7199e+02	11.137599	 3.2649e+05	 9.7132e+02	11.553862	 4.8563e+05	 1.0754e+03	10.532129	 1.021732	  37.44	 8.69	        	10.280813	0	0	0	1	1	0	0	0	0	1	0	       	       	       	          	       	      	                  	1237671557548867646	 26393885	5333-24-1   	URAT1-413013085	J053345.86-073028.9	19630680	S1RM000258	                	05334586-0730289 	                     	 83.44113621899	 -7.50803391215
+
+#Table	I_355_paramp:
+#Name: I/355/paramp
+#Title: 1D astrophysical parameters produced by the Apsis processing chain developed in Gaia DPAC CU8 (1590932717 sources) (astrophysical_parameters)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	PQSO	(F11.8)		[ucd=stat.probability]
+#Column	PGal	(F11.8)		[ucd=stat.probability]
+#Column	Pstar	(F11.8)		[ucd=stat.probability]
+#Column	PWD	(F11.8)		[ucd=stat.probability]
+#Column	Pbin	(F11.8)		[ucd=stat.probability]
+#Column	Teff	(F10.4)		[ucd=phys.temperature.effective]
+#Column	logg	(F7.4)		[ucd=phys.gravity]
+#Column	[Fe/H]	(F7.4)		[ucd=phys.abund.Fe]
+#Column	Dist	(F10.4)		[ucd=pos.distance]
+#Column	A0	(F7.4)		[ucd=phys.absorption;em.opt.V]
+#Column	AG	(F7.4)		[ucd=phys.absorption]
+#Column	ABP	(F7.4)		[ucd=phys.absorption;em.opt.B]
+#Column	ARP	(F7.4)		[ucd=phys.absorption;em.opt.R]
+#Column	E(BP-RP)	(F7.4)		[ucd=stat.value;phot.color.excess;em.opt]
+#Column	GMAG	(F7.4)		[ucd=phys.magAbs;em.opt]
+#Column	Rad	(F9.4)		[ucd=phys.size.radius]
+#Column	Rad-Flame	(F8.4)		[ucd=phys.size.radius]
+#Column	Lum-Flame	(E10.3)		[ucd=phys.luminosity]
+#Column	Mass-Flame	(F6.3)		[ucd=phys.mass]
+#Column	Age-Flame	(F6.3)		[ucd=time.age]
+#Column	z-Flame	(F11.8)		[ucd=src.redshift]
+#Table	I_355_paramsup:
+#Name: I/355/paramsup
+#Title: Additional parameters from the Apsis processing chain, compared to the main table astrophysical parameters, from modules that produce more than one result for a parameter (473020612 sources) (astrophysical_parameters_supp)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	SolID	(I19)		[ucd=meta.version]
+#Column	Teff	(F9.4)		[ucd=phys.temperature.effective]
+#Column	logg	(F7.4)		[ucd=phys.gravity]
+#Column	[M/H]	(F7.4)		[ucd=phys.abund.Fe]
+#Column	Dist	(F10.4)		[ucd=pos.distance]
+#Column	A0	(F7.4)		[ucd=phys.absorption;em.opt.V]
+#Column	AG	(F7.4)		[ucd=phys.absorption;em.opt]
+#Column	ABP	(F7.4)		[ucd=phys.absorption;em.opt.B]
+#Column	ARP	(F7.4)		[ucd=phys.absorption;em.opt.R]
+#Column	E(BP-RP)	(F7.4)		[ucd=phot.color.excess;em.opt]
+#Column	GMAG	(F7.4)		[ucd=phys.magAbs;em.opt]
+#Column	Rad	(F9.4)		[ucd=phys.size.radius]
+#Column	logpost	(D13.6)		[ucd=stat.fit.goodness]
+#Column	[alpha/Fe]-ANN	(F5.2)		[ucd=phys.abund]
+#Column	Rad-Flame	(F13.9)		[ucd=phys.size.radius]
+#Column	Lum-Flame	(F9.4)		[ucd=phys.luminosity]
+#Column	Mass-Flame	(F11.8)		[ucd=phys.mass]
+#Column	Age-Flame	(F11.8)		[ucd=time.age]
+#Column	Evol	(I4)		[ucd=src.class]
+#Column	z-Flame	(F11.8)		[ucd=src.redshift]
+#Column	BolCorr	(F10.7)		[ucd=phot.mag.bc]
+#Table	I_355_epphot:
+#Name: I/355/epphot
+#Title: Light curves for a given object in bands G, BP and RP (555868797 rows) (epoch_photometry)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	TransitID	(I17)		[ucd=meta.id]
+#Column	TimeG	(F11.6)		[ucd=time.epoch;stat.mean]
+#Column	FG	(D14.7)		[ucd=phot.flux;em.opt]
+#Column	e_FG	(D14.7)		[ucd=stat.error;phot.flux;em.opt]
+#Column	RFG	(D12.5)		[ucd=stat.snr;phot.flux;em.opt]
+#Column	Gmag	(F9.6)		[ucd=phot.mag;em.opt]
+#Column	NG	(I1)		[ucd=meta.number]
+#Column	TimeBP	(F9.4)		[ucd=time.epoch;stat.mean]
+#Column	FBP	(D14.7)		[ucd=phot.flux;em.opt.B]
+#Column	e_FBP	(D14.7)		[ucd=stat.error;phot.flux;em.opt.B]
+#Column	RFBP	(D12.5)		[ucd=stat.snr;phot.flux;em.opt.B]
+#Column	BPmag	(F9.6)		[ucd=phot.mag;em.opt.B]
+#Column	TimeRP	(F9.4)		[ucd=time.epoch;stat.mean]
+#Column	FRP	(D14.7)		[ucd=phot.flux;em.opt.R]
+#Column	e_FRP	(D14.7)		[ucd=stat.error;phot.flux;em.opt.R]
+#Column	RFRP	(D12.5)		[ucd=stat.snr;phot.flux;em.opt.R]
+#Column	RPmag	(F9.6)		[ucd=phot.mag;em.opt.R]
+#Column	noisyFlag	(I1)		[ucd=meta.code.status]
+#Column	SMuFlag	(I1)		[ucd=meta.code.status]
+#Column	AF1uFlag	(I1)		[ucd=meta.code.status]
+#Column	AF2uFlag	(I1)		[ucd=meta.code.status]
+#Column	AF3uFlag	(I1)		[ucd=meta.code.status]
+#Column	AF4uFlag	(I1)		[ucd=meta.code.status]
+#Column	AF5uFlag	(I1)		[ucd=meta.code.status]
+#Column	AF6uFlag	(I1)		[ucd=meta.code.status]
+#Column	AF7uFlag	(I1)		[ucd=meta.code.status]
+#Column	AF8uFlag	(I1)		[ucd=meta.code.status]
+#Column	AF9uFlag	(I1)		[ucd=meta.code.status]
+#Column	BPuFlag	(I1)		[ucd=meta.code.status]
+#Column	RPuFlag	(I1)		[ucd=meta.code.status]
+#Column	SMrFlag	(I1)		[ucd=meta.code.status]
+#Column	AF1rFlag	(I1)		[ucd=meta.code.status]
+#Column	AF2rFlag	(I1)		[ucd=meta.code.status]
+#Column	AF3rFlag	(I1)		[ucd=meta.code.status]
+#Column	AF4rFlag	(I1)		[ucd=meta.code.status]
+#Column	AF5rFlag	(I1)		[ucd=meta.code.status]
+#Column	AF6rFlag	(I1)		[ucd=meta.code.status]
+#Column	AF7rFlag	(I1)		[ucd=meta.code.status]
+#Column	AF8rFlag	(I1)		[ucd=meta.code.status]
+#Column	AF9rFlag	(I1)		[ucd=meta.code.status]
+#Column	BPrFlag	(I1)		[ucd=meta.code.status]
+#Column	RPrFlag	(I1)		[ucd=meta.code.status]
+#Column	GrVFlag	(I1)		[ucd=meta.code.status]
+#Column	BPrVFlag	(I1)		[ucd=meta.code.status]
+#Column	RPrVFlag	(I1)		[ucd=meta.code.status]
+#Table	I_355_rvsmean:
+#Name: I/355/rvsmean
+#Title: RVS mean sampled spectrum table (2400147645 lines) (rvs_mean_spectrum)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RAICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	NTransit	(I3)		[ucd=meta.number]
+#Column	NcCCD	(I3)		[ucd=meta.number]
+#Column	NdCDD	(I3)		[ucd=meta.number]
+#Column	lambda	(F6.2)		[ucd=em.wl]
+#Column	Flux	(F10.7)		[ucd=phot.flux;em.opt.I]
+#Column	e_Flux	(F10.7)		[ucd=stat.error;phot.flux;em.opt.I]
+#Table	I_355_xpsummary:
+#Name: I/355/xpsummary
+#Title: Auxiliary information about the mean BP/RP spectrum (219197643 sources) (xp_summary)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	SolID	(I19)		[ucd=meta.version]
+#Column	NBPbases	(I2)		[ucd=meta.number]
+#Column	BPrelsh	(F9.6)		[ucd=stat.fit.param]
+#Column	NBP	(I4)		[ucd=stat.fit.param]
+#Column	NBPrej	(I4)		[ucd=stat.fit.param]
+#Column	BPstddev	(F10.6)		[ucd=stat.stdev]
+#Column	BPchi2r	(D12.5)		[ucd=stat.fit.chi2]
+#Column	NTransBP	(I3)		[ucd=stat.fit.param]
+#Column	NcTransBP	(I2)		[ucd=stat.fit.param]
+#Column	NbTransBP	(I3)		[ucd=stat.fit.param]
+#Column	NRPbases	(I2)		[ucd=stat.fit.param]
+#Column	NRPrelsh	(F9.6)		[ucd=stat.fit.param]
+#Column	NRP	(I5)		[ucd=stat.fit.param]
+#Column	NRPrej	(I4)		[ucd=stat.fit.param]
+#Column	RPstdev	(F9.6)		[ucd=stat.stdev]
+#Column	RPchi2r	(D12.5)		[ucd=stat.fit.chi2]
+#Column	NTransRP	(I3)		[ucd=stat.fit.param]
+#Column	NcTransRP	(I3)		[ucd=stat.fit.param]
+#Column	NbTransRP	(I3)		[ucd=stat.fit.param]
+Source	RA_ICRS	DE_ICRS	SolID	NBPbases	BPrelsh	NBP	NBPrej	BPstddev	BPchi2r	NTransBP	NcTransBP	NbTransBP	NRPbases	NRPrelsh	NRP	NRPrej	RPstdev	RPchi2r	NTransRP	NcTransRP	NbTransRP
+-------------------	---------------	---------------	-------------------	--	---------	----	----	----------	------------	---	--	---	--	---------	-----	----	---------	------------	---	---	---
+3016449200924716032	083.44113412113	-07.50803707954	4545469030156206080	 9	 0.999998	2137	  11	  1.321519	 3.63603e+03	 37	 0	  0	 3	 0.999993	 2463	  24	 1.729441	 7.20225e+03	 43	  0	  0
+
+#Table	I_355_xpsample:
+#Name: I/355/xpsample
+#Title: BP/RP externally calibrated sampled mean spectrum (11822651939 rows) (xp_sampled_mean_spectrum)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	lambda	(I4)		[ucd=em.wl]
+#Column	Flux	(D14.7)		[ucd=phot.flux;em.opt]
+#Column	e_Flux	(D14.7)		[ucd=stat.error;phot.flux;em.opt]
+Source	RA_ICRS	DE_ICRS	lambda	Flux	e_Flux
+-------------------	---------------	---------------	----	--------------	--------------
+3016449200924716032	083.44113412113	-07.50803707954	 336	 5.7939600e-16	 5.4879248e-17
+3016449200924716032	083.44113412113	-07.50803707954	 338	 5.5700124e-16	 4.0412440e-17
+3016449200924716032	083.44113412113	-07.50803707954	 340	 5.2120780e-16	 3.2609495e-17
+
+#Table	I_355_xpcont:
+#Name: I/355/xpcont
+#Title: Mean BP and RP spectra based on the continuous representation in basis functions (219197643 rows) (gaia_dr3_xpcont)
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	SolID	(I19)		[ucd=meta.version]
+#Column	BPDOF	(I4)		[ucd=stat.fit.dof]
+#Column	NBP	(I4)		[ucd=meta.number]
+#Column	BPNrej	(I4)		[ucd=meta.number]
+#Column	BPstddev	(F13.9)		[ucd=stat.stdev]
+#Column	BPchi2r	(D13.6)		[ucd=stat.fit.chi2]
+#Column	NBPbases	(I2)		[ucd=meta.number]
+#Column	BPrelsh	(F12.9)		[ucd=stat.fit.param]
+#Column	RPDOF	(I5)		[ucd=stat.fit.dof]
+#Column	NRP	(I5)		[ucd=meta.number]
+#Column	RPNrej	(I4)		[ucd=meta.number]
+#Column	RPstddev	(F12.9)		[ucd=stat.stdev]
+#Column	RPchi2r	(D13.6)		[ucd=stat.fit.chi2]
+#Column	NRPbases	(I2)		[ucd=meta.number]
+#Column	RPrelsh	(F11.8)		[ucd=stat.fit.param]
+#Column	BPrecnoS	(I11)		[ucd=meta.number]
+#Column	BPNelem	(I2)		[ucd=meta.number]
+#Column	BPcorrrecnoS	(I12)		[ucd=meta.number]
+#Column	BPcorrNelem	(I4)		[ucd=meta.number]
+#Column	RPrecnoS	(I11)		[ucd=meta.number]
+#Column	RPNelem	(I2)		[ucd=meta.number]
+#Column	RPcorrrecnoS	(I12)		[ucd=meta.number]
+#Column	RPcorrNelem	(I4)		[ucd=meta.number]
+Source	RA_ICRS	DE_ICRS	SolID	BPDOF	NBP	BPNrej	BPstddev	BPchi2r	NBPbases	BPrelsh	RPDOF	NRP	RPNrej	RPstddev	RPchi2r	NRPbases	RPrelsh	BPrecnoS	BPNelem	BPcorrrecnoS	BPcorrNelem	RPrecnoS	RPNelem	RPcorrrecnoS	RPcorrNelem
+-------------------	---------------	---------------	-------------------	----	----	----	-------------	-------------	--	------------	-----	-----	----	------------	-------------	--	-----------	-----------	--	------------	----	-----------	--	------------	----
+3016449200924716032	083.44113412113	-07.50803707954	4545469030156206080	2082	2137	  11	  1.321518900	 3.636030e+03	 9	 0.999998400	 2408	 2463	  24	 1.729441400	 7.202250e+03	 3	 0.99999297	 3287173890	55	 88753695030	1485	 3287173890	55	 88753695030	1485
+
+#Table	I_355_spectra:
+#Name: I/355/spectra
+#Title: Gaia DR3 spectra view (34468373 sources)
+#Column	RA_ICRS	(F15.11)		[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)		[ucd=pos.eq.dec;meta.main]
+#Column	Source	(I19)		[ucd=meta.id;meta.main]
+#Column	plotXPsamp	(A4)		[ucd=meta.ref.url]
+#Column	dataXPSamp	(A3)		[ucd=meta.ref.url]
+
+#RESOURCE=yCat_1360
+#Name: I/360
+#Title: Gaia DR3 Part 6. Performance verification (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/360	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/360	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cite

@@ -1,0 +1,4 @@
+2MASS	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	Qflg
+ 	mag	mag	mag	mag	mag	mag	
+-----------------	------	------	------	------	------	------	---
+23084567+1745498 	16.264	 0.102	16.229	 0.199	15.131	 0.160	ACC
