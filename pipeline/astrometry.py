@@ -3,7 +3,8 @@
 In code: from pipeline.astrometry import load; topix,tosky=load('m96/m96_stack.fits'); x,y=topix(ra,dec)
 Method: stars detected in the stack's green plane; Gaia stars (G < 13) around the header pointing projected onto the sky plane at the
 pixel scale from FOCALLEN and XPIXSZ; every rotation (0.5 degree steps, both mirror orientations) tried, and the one where most star
-pairs share one offset kept; then a cubic map is fitted to the matched stars with outliers rejected (both directions)."""
+pairs share one offset kept; then a cubic map is fitted to the matched stars with outliers rejected (both directions), and stars are matched again with that map
+(five rounds), so the fit covers the whole frame and not only where the first guess (a pure rotation) was close."""
 import os,sys,csv,urllib.request,urllib.parse,numpy as np
 from astropy.io import fits
 from .core import detect
@@ -35,9 +36,12 @@ def solve(stack):
             if hst[j]>best[0]: best=(hst[j],par,th,a[j[0]]+4,b[j[1]]+4)
     n,par,th,dx,dy=best; c,si=np.cos(th),np.sin(th)
     U,V=plane(G[:,0],G[:,1],ra0,de0); Pall=np.column_stack([U,V])/scale; Q=np.column_stack([c*Pall[:,0]-si*Pall[:,1],(si*Pall[:,0]+c*Pall[:,1])*par])+[W/2+dx,H/2+dy]
-    D=np.hypot(*(S[:,None,:2]-Q[None]).transpose(2,0,1)); m=D.argmin(1); k=D.min(1)<6; A=T(U[m],V[m]); X=S[:,:2]
-    for _ in range(8):
-        C=np.linalg.lstsq(A[k],X[k],rcond=None)[0]; r=np.hypot(*(A@C-X).T); k=(D.min(1)<6)&(r<max(.3,3*np.median(r[k])))
+    X=S[:,:2]
+    for it in range(5):     # match, fit, and match again with the fitted map, so stars where the first guess is off get matched too
+        if it: Q=T(U,V)@C
+        D=np.hypot(*(S[:,None,:2]-Q[None]).transpose(2,0,1)); m=D.argmin(1); lim=6 if it==0 else 3; k=D.min(1)<lim; A=T(U[m],V[m])
+        for _ in range(8):
+            C=np.linalg.lstsq(A[k],X[k],rcond=None)[0]; r=np.hypot(*(A@C-X).T); k=(D.min(1)<lim)&(r<max(.3,3*np.median(r[k])))
     B=np.linalg.lstsq(T(X[k,0]/W-.5,X[k,1]/H-.5),np.column_stack([U[m],V[m]])[k],rcond=None)[0]
     back=np.hypot(*((T(X[k,0]/W-.5,X[k,1]/H-.5)@B)-np.column_stack([U[m],V[m]])[k]).T)/scale
     np.savez(os.path.join(folder,'astrometry.npz'),C=C,B=B,ra0=ra0,de0=de0,W=W,H=H)

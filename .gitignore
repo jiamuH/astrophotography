@@ -16,3 +16,6 @@ pipeline/site.py
 # Not part of the repository
 asiair_backup/
 __pycache__/
+
+# Local lists of files on the drives
+xisf_inventory*.csv

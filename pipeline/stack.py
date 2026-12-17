@@ -1,5 +1,5 @@
 """Align and combine every light frame of one target, from any number of nights -> <target folder>/<name>_stack.fits (red, green, blue; linear).
-  python3 -m pipeline.stack "M 96"                          all folders named M 96 (spaces, case and _ - ignored) on the drive
+  python3 -m pipeline.stack "M 96"                          all folders named M 96 (spaces, case and _ - ignored) on the drive (and OTHER_DATA drives if connected)
   python3 -m pipeline.stack "M 96" --nights 2026-01-15      only frames from these UTC dates (several allowed)
   python3 -m pipeline.stack --folder PATH --folder PATH     explicit folders
   python3 -m pipeline.stack "M 96" --list                   list the frames found and the masters each set gets, then stop
@@ -12,22 +12,25 @@ are combined weighted by 1/noise^2 after rejecting pixels far from the median. A
 a residual above 0.6 px, or star brightness outside 0.67-1.25 of that expected from its exposure and gain (cloud).
 Before that, every frame's star shape is measured (pipeline.quality, saved next to the output as <output>_frame_quality.csv) and a frame is left out when its stars
 are trailed or blurred: roundness (short axis / long axis) below --round (default 0.75) or width above --wide (default 1.3) times the median width.
+Pointing: a frame whose header pointing is more than --max-offset degrees (default 0.5) from the median of all frames is left out (misfiled frames).
+Mosaics: --mosaic NAME writes to <NAME>/<panel name>/<panel name>_stack.fits, one folder per panel, for pipeline.mosaic.
+--include-sorted also searches sorted_data when finding folders by name.
 Other options: --test (12 frames spread over the set, output ends in _test), --filter rgb|nb, --group, --workers, --output, --name"""
 import warnings; warnings.filterwarnings('ignore')
 import os,re,glob,time,argparse,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 from astropy.io import fits
-from . import DATA,ROOT
+from . import DATA,OTHER_DATA,ROOT
 from .core import debayer,detect,align,blocks,smooth
 from . import calibration as cal
 SKIPDIRS=('Calibration_data','sorted_data','solar_videos')
 norm=lambda s:re.sub(r'[\s_\-]','',s).lower()
 
-def find(target):
+def find(target,include_sorted=False):
     """Folders on the drive whose name matches the target and that hold light frames, oldest night first."""
-    out=[]
-    for d,sub,files in os.walk(DATA):
-        sub[:]=sorted(x for x in sub if x not in SKIPDIRS and not x.startswith('.'))
+    out=[]; skip=[x for x in SKIPDIRS if not (include_sorted and x=='sorted_data')]
+    for d,sub,files in (x for root in [DATA]+[q for q in OTHER_DATA if os.path.isdir(q)] for x in os.walk(root)):
+        sub[:]=sorted(x for x in sub if x not in skip and not x.startswith('.'))
         if norm(os.path.basename(d))==norm(target) and any(f.startswith('Light') and f.endswith('.fit') for f in files): out.append(d)
     return out
 
@@ -46,11 +49,16 @@ def frames(folders,nights=None):
 def main():
     ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter); a=ap.add_argument
     a('target',nargs='?'); a('--folder',action='append'); a('--nights',nargs='+'); a('--list',action='store_true'); a('--test',action='store_true')
-    a('--reference'); a('--round',type=float,default=.75); a('--wide',type=float,default=1.3); a('--filter',default='rgb'); a('--zero',type=float); a('--group',type=int,default=24); a('--workers',type=int,default=8); a('--output'); a('--name')
+    a('--reference'); a('--round',type=float,default=.75); a('--wide',type=float,default=1.3); a('--filter',default='rgb'); a('--zero',type=float); a('--group',type=int,default=24); a('--workers',type=int,default=8); a('--output'); a('--name'); a('--mosaic'); a('--include-sorted',action='store_true'); a('--max-offset',type=float,default=.5)
     o=ap.parse_args(); t0=time.time()
-    folders=o.folder or find(o.target); assert folders,'no folder with light frames named %r'%o.target
+    folders=o.folder or find(o.target,o.include_sorted); assert folders,'no folder with light frames named %r'%o.target
     F,H=frames(folders,o.nights); assert F,'no frames'
-    name=o.name or norm(o.target or os.path.basename(folders[0])); out=o.output or os.path.join(ROOT,name,name+'_stack.fits')
+    name=o.name or norm(o.target or os.path.basename(folders[0])); out=o.output or (os.path.join(ROOT,o.mosaic,name,name+'_stack.fits') if o.mosaic else os.path.join(ROOT,name,name+'_stack.fits'))
+    P=np.array([(H[f].get('RA',np.nan),H[f].get('DEC',np.nan)) for f in F],float)
+    if np.isfinite(P).all() and len(F)>2:
+        m=np.median(P,0); off=np.hypot((P[:,0]-m[0])*np.cos(np.radians(m[1])),P[:,1]-m[1]); far=off>o.max_offset
+        for f,d in zip(np.array(F)[far],off[far]): print('  left out, pointed %.2f deg from the other frames: %s'%(d,os.path.basename(f)))
+        F=[f for f,x in zip(F,far) if not x]
     from .quality import measure; import csv; Q=measure(F,o.workers); qf=out.replace('.fits','')+'_frame_quality.csv'; os.makedirs(os.path.dirname(qf),exist_ok=True)
     with open(qf,'w',newline='') as fh: w=csv.DictWriter(fh,list(Q[0])); w.writeheader(); w.writerows(Q)
     mw=np.median([q['width'] for q in Q]); bad=[(f,q) for f,q in zip(F,Q) if q['roundness']<o.round or q['width']>o.wide*mw]
@@ -64,7 +72,7 @@ def main():
         h=H[f]; k=(h['EXPTIME'],h['GAIN'],h['DATE-OBS'][:10])
         if k not in C: C[k]=cal.choose(h,o.filter)
         sets.setdefault(k[:2]+tuple(C[k][m] for m in ('dark','bias','flat','hot')),[]).append(f)
-    print('%d frames in %d folder(s): %s'%(len(F),len(folders),'; '.join(d.replace(DATA,'') for d in folders)))
+    print('%d frames in %d folder(s): %s'%(len(F),len(folders),'; '.join(d.replace(DATA,'').replace('/Volumes/','') for d in folders)))
     for k,v in sets.items():
         nights=sorted({H[f]['DATE-OBS'][:10] for f in v}); b=lambda p:p and os.path.basename(p)
         print('  %3d frames, %g s, gain %d, nights %s: dark %s, bias %s, flat %s, hot pixels from %s'%(len(v),k[0],k[1],', '.join(nights),b(k[2]) if o.zero is None else 'none (constant %g)'%o.zero,b(k[3]),b(k[4]),b(k[5])))
