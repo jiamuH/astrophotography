@@ -2,7 +2,7 @@
 Usage: python3 compare_contents.py CARD FOLDER [FOLDER ...]"""
 import os,sys
 from collections import defaultdict
-M=1<<20; E=('.MP4','.ARW','.MOV','.JPG','.HIF'); S=defaultdict(list); card=sys.argv[1]
+M=1<<20; E=('.MP4','.ARW','.MOV','.JPG','.HIF','.FIT'); S=defaultdict(list); card=sys.argv[1]
 def walk(root):
     for r,d,f in os.walk(root):
         d[:]=[x for x in d if not x.startswith('.') and x!='THMBNL']
